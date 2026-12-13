@@ -1,0 +1,126 @@
+{
+ "formato": "ubika-prueba/v1",
+ "participante": "P3",
+ "inicio": "2026-12-12T20:18:00-03:00",
+ "duracion_s": 746,
+ "perfil": {
+  "edad": "35 a 44",
+  "vinculo": "vivo",
+  "frecuencia": "casi_siempre",
+  "apps": [
+   "Facebook",
+   "Instagram"
+  ],
+  "dispositivo": "celular",
+  "excluido": "no"
+ },
+ "tareas": [
+  {
+   "id": "t1",
+   "estado": "autonoma",
+   "tiempo_s": 158,
+   "seq": 5,
+   "respuesta": "Cafetería Puerto Sur, Gs. 30.000 para dos, cierra a las 21:00.",
+   "comentarios": "No estaba segura de que «Gs.» fuera el precio final.",
+   "eventos": {
+    "vistas": 6,
+    "volver": 1,
+    "validaciones": 0,
+    "sin_resultados": 0,
+    "acciones": 1,
+    "pantallas": [
+     "inicio",
+     "buscar",
+     "resultados",
+     "lugar/cafeteria-puerto-sur"
+    ]
+   }
+  },
+  {
+   "id": "t2",
+   "estado": "autonoma",
+   "tiempo_s": 171,
+   "seq": 4,
+   "respuesta": "Dos tostados en la cafetería: Gs. 36.000, quedó guardado.",
+   "comentarios": "Muchos pasos para comparar; tuve que volver atrás varias veces.",
+   "eventos": {
+    "vistas": 10,
+    "volver": 3,
+    "validaciones": 0,
+    "sin_resultados": 0,
+    "acciones": 3,
+    "pantallas": [
+     "inicio",
+     "buscar",
+     "resultados",
+     "lugar/cafeteria-puerto-sur",
+     "lugar/lomiteria-costanero",
+     "guardados"
+    ]
+   }
+  },
+  {
+   "id": "t3",
+   "estado": "asistida",
+   "tiempo_s": 142,
+   "seq": 4,
+   "respuesta": "Le di 4 estrellas y quedó publicada en la ficha.",
+   "comentarios": "Cuando toqué la estrella no pasó nada visible; no sabía si se había marcado.",
+   "eventos": {
+    "vistas": 7,
+    "volver": 1,
+    "validaciones": 1,
+    "sin_resultados": 0,
+    "acciones": 2,
+    "pantallas": [
+     "visitas",
+     "resena/panaderia-central",
+     "resena-lista",
+     "lugar/panaderia-central"
+    ]
+   }
+  },
+  {
+   "id": "t4",
+   "estado": "autonoma",
+   "tiempo_s": 95,
+   "seq": 5,
+   "respuesta": "Avisé que el precio no coincidía.",
+   "comentarios": "",
+   "eventos": {
+    "vistas": 5,
+    "volver": 0,
+    "validaciones": 0,
+    "sin_resultados": 0,
+    "acciones": 1,
+    "pantallas": [
+     "lugar/fruteria-a",
+     "reportar/fruteria-a",
+     "reporte-listo"
+    ]
+   }
+  }
+ ],
+ "sus": {
+  "respuestas": [
+   4,
+   2,
+   4,
+   3,
+   4,
+   2,
+   4,
+   2,
+   4,
+   3
+  ],
+  "puntaje": 70.0
+ },
+ "comentarios": {
+  "facil": "Se entiende qué lugar es cuál por la foto y el rubro.",
+  "dificil": "Las estrellas para calificar: no notaba que se habían marcado.",
+  "recomendar": "Sí, sobre todo para precios antes de salir de casa."
+ },
+ "fuente": "datos sintéticos de validación",
+ "_nota": "Respuesta generada para probar la planilla y el análisis. No proviene de una persona."
+}

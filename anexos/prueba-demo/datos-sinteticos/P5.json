@@ -1,0 +1,129 @@
+{
+ "formato": "ubika-prueba/v1",
+ "participante": "P5",
+ "inicio": "2026-12-12T21:33:00-03:00",
+ "duracion_s": 889,
+ "perfil": {
+  "edad": "25 a 34",
+  "vinculo": "visita_seguido",
+  "frecuencia": "casi_nunca",
+  "apps": [
+   "Facebook"
+  ],
+  "dispositivo": "celular",
+  "excluido": "no"
+ },
+ "tareas": [
+  {
+   "id": "t1",
+   "estado": "autonoma",
+   "tiempo_s": 149,
+   "seq": 4,
+   "respuesta": "Pizzería, porción de Gs. 9.000, hasta las 23:00.",
+   "comentarios": "Busqué «pizza» y apareció; no entendí los filtros de arriba.",
+   "eventos": {
+    "vistas": 7,
+    "volver": 2,
+    "validaciones": 0,
+    "sin_resultados": 1,
+    "acciones": 1,
+    "pantallas": [
+     "inicio",
+     "buscar",
+     "resultados",
+     "lugar/pizzeria-don-silvio"
+    ]
+   }
+  },
+  {
+   "id": "t2",
+   "estado": "autonoma",
+   "tiempo_s": 165,
+   "seq": 4,
+   "respuesta": "Dos porciones de pizza: Gs. 18.000, guardado.",
+   "comentarios": "Encontré los precios pero tuve que entrar a cada lugar para verlos.",
+   "eventos": {
+    "vistas": 11,
+    "volver": 4,
+    "validaciones": 0,
+    "sin_resultados": 1,
+    "acciones": 3,
+    "pantallas": [
+     "inicio",
+     "buscar",
+     "resultados",
+     "lugar/pizzeria-don-silvio",
+     "lugar/lomiteria-costanero",
+     "guardados"
+    ]
+   }
+  },
+  {
+   "id": "t3",
+   "estado": "asistida",
+   "tiempo_s": 155,
+   "seq": 3,
+   "respuesta": "Dejé la reseña con 3 estrellas.",
+   "comentarios": "No encontraba desde dónde escribir la reseña; entré por Mis visitas y ahí apareció.",
+   "eventos": {
+    "vistas": 9,
+    "volver": 3,
+    "validaciones": 1,
+    "sin_resultados": 0,
+    "acciones": 2,
+    "pantallas": [
+     "inicio",
+     "perfil",
+     "mis-resenas",
+     "visitas",
+     "resena/panaderia-central",
+     "resena-lista"
+    ]
+   }
+  },
+  {
+   "id": "t4",
+   "estado": "no_completada",
+   "tiempo_s": 240,
+   "seq": 2,
+   "respuesta": "",
+   "comentarios": "No encontré dónde avisar del precio. Toqué en varios lugares de la ficha y me rendí.",
+   "eventos": {
+    "vistas": 13,
+    "volver": 5,
+    "validaciones": 0,
+    "sin_resultados": 2,
+    "acciones": 0,
+    "pantallas": [
+     "lugar/fruteria-a",
+     "lugar/fruteria-a",
+     "resultados",
+     "lugar/fruteria-a",
+     "reportar/fruteria-a"
+    ]
+   }
+  }
+ ],
+ "sus": {
+  "respuestas": [
+   3,
+   3,
+   4,
+   3,
+   3,
+   3,
+   4,
+   3,
+   3,
+   3
+  ],
+  "puntaje": 55.0
+ },
+ "comentarios": {
+  "facil": "Guardar un lugar para después.",
+  "dificil": "No encontré cómo avisar que un precio estaba mal. Eso me frustró.",
+  "recomendar": "Tal vez; si no encuentro cómo avisar, no sé cuánto confiar."
+ },
+ "fuente": "datos sintéticos de validación",
+ "_nota": "Respuesta generada para probar la planilla y el análisis. No proviene de una persona."
+}

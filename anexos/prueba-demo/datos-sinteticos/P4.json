@@ -1,0 +1,124 @@
+{
+ "formato": "ubika-prueba/v1",
+ "participante": "P4",
+ "inicio": "2026-12-12T20:55:00-03:00",
+ "duracion_s": 438,
+ "perfil": {
+  "edad": "17 a 20",
+  "vinculo": "estudio_o_trabajo",
+  "frecuencia": "a_veces",
+  "apps": [
+   "Instagram"
+  ],
+  "dispositivo": "celular",
+  "excluido": "no"
+ },
+ "tareas": [
+  {
+   "id": "t1",
+   "estado": "autonoma",
+   "tiempo_s": 52,
+   "seq": 7,
+   "respuesta": "Lomitería, Gs. 55.000, hasta las 23:00.",
+   "comentarios": "",
+   "eventos": {
+    "vistas": 5,
+    "volver": 0,
+    "validaciones": 0,
+    "sin_resultados": 1,
+    "acciones": 2,
+    "pantallas": [
+     "inicio",
+     "buscar",
+     "resultados",
+     "lugar/lomiteria-costanero"
+    ]
+   }
+  },
+  {
+   "id": "t2",
+   "estado": "autonoma",
+   "tiempo_s": 88,
+   "seq": 6,
+   "respuesta": "Lomito clásico x2: Gs. 90.000, guardado.",
+   "comentarios": "La búsqueda «almuerzo» no me dio nada; probé con «lomito» y ahí sí.",
+   "eventos": {
+    "vistas": 7,
+    "volver": 1,
+    "validaciones": 0,
+    "sin_resultados": 1,
+    "acciones": 3,
+    "pantallas": [
+     "inicio",
+     "buscar",
+     "resultados",
+     "lugar/lomiteria-costanero",
+     "guardados"
+    ]
+   }
+  },
+  {
+   "id": "t3",
+   "estado": "autonoma",
+   "tiempo_s": 74,
+   "seq": 7,
+   "respuesta": "5 estrellas, publicada en la ficha.",
+   "comentarios": "",
+   "eventos": {
+    "vistas": 6,
+    "volver": 0,
+    "validaciones": 0,
+    "sin_resultados": 0,
+    "acciones": 2,
+    "pantallas": [
+     "visitas",
+     "resena/panaderia-central",
+     "resena-lista",
+     "lugar/panaderia-central"
+    ]
+   }
+  },
+  {
+   "id": "t4",
+   "estado": "autonoma",
+   "tiempo_s": 44,
+   "seq": 7,
+   "respuesta": "Avisé del precio en un minuto.",
+   "comentarios": "",
+   "eventos": {
+    "vistas": 4,
+    "volver": 0,
+    "validaciones": 0,
+    "sin_resultados": 0,
+    "acciones": 1,
+    "pantallas": [
+     "lugar/fruteria-a",
+     "reportar/fruteria-a",
+     "reporte-listo"
+    ]
+   }
+  }
+ ],
+ "sus": {
+  "respuestas": [
+   4,
+   1,
+   4,
+   1,
+   4,
+   1,
+   5,
+   1,
+   4,
+   2
+  ],
+  "puntaje": 87.5
+ },
+ "comentarios": {
+  "facil": "Rápido de usar, no tuve que pensar mucho.",
+  "dificil": "Algunas búsquedas no dan resultado y hay que adivinar qué palabra usar.",
+  "recomendar": "Sí, lo usaría seguido."
+ },
+ "fuente": "datos sintéticos de validación",
+ "_nota": "Respuesta generada para probar la planilla y el análisis. No proviene de una persona."
+}

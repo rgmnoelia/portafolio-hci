@@ -1,0 +1,15 @@
+# Respuestas de la prueba
+
+Guardá acá el JSON que manda cada participante (por WhatsApp o como archivo
+`.json`), un archivo por participante:
+
+- `P1.json`, `P2.json`, `P3.json`, `P4.json`, `P5.json`
+
+Si te lo mandan pegado como texto, guardalo igual en un archivo `.txt` con el
+código como nombre: el analizador encuentra el JSON dentro del texto.
+
+Después corré:
+
+    python herramientas/analizar.py
+
+y la sección 8 del portafolio se regenera sola con los resultados reales.

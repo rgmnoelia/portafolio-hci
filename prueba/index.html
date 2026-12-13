@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Prueba de usabilidad · Ubika</title>
+  <meta name="description" content="Planilla autoadministrada de la prueba de usabilidad de la demo de Ubika: consentimiento, tareas con cronómetro, SEQ y cuestionario SUS.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#023E8A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23023E8A'/%3E%3Cpath d='M8 17l5 5 11-11' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --claro: #caf0f8;
+      --primario: #0077b6;
+      --oscuro: #023e8a;
+      --tinta: #0a0a14;
+      --tinta-2: #4a5a67;
+      --fondo: #ffffff;
+      --fondo-2: #f4f8fb;
+      --borde: #d7e6ee;
+      --exito: #0f6b45;
+      --exito-fondo: #e6f6ee;
+      --error: #b3261e;
+      --error-fondo: #fdecea;
+      --radio: 16px;
+      color-scheme: light;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      background: #eaf3f8;
+      color: var(--tinta);
+      font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    :focus-visible { outline: 3px solid var(--oscuro); outline-offset: 2px; }
+
+    .marco {
+      max-width: 560px;
+      min-height: 100vh;
+      min-height: 100dvh;
+      margin: 0 auto;
+      background: var(--fondo);
+    }
+
+    .pantalla { padding: 26px 22px 34px; }
+    .pantalla[hidden] { display: none; }
+
+    .franja {
+      margin: 0;
+      padding: 10px 16px;
+      background: var(--oscuro);
+      color: #ffffff;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    .franja a { color: var(--claro); font-weight: 700; }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+      color: var(--oscuro);
+      font-weight: 800;
+      letter-spacing: 0.2px;
+    }
+
+    .logo::before {
+      content: "";
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--primario);
+      -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21s6.5-5.3 6.5-10.3a6.5 6.5 0 0 0-13 0C5.5 15.7 12 21 12 21z' fill='none' stroke='white' stroke-width='2'/%3E%3Ccircle cx='12' cy='10.6' r='2.4' fill='white'/%3E%3C/svg%3E") center / contain no-repeat, linear-gradient(var(--primario), var(--primario));
+      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 21s6.5-5.3 6.5-10.3a6.5 6.5 0 0 0-13 0C5.5 15.7 12 21 12 21z' fill='none' stroke='black' stroke-width='2'/%3E%3Ccircle cx='12' cy='10.6' r='2.4' fill='black'/%3E%3C/svg%3E") center / contain no-repeat, linear-gradient(var(--primario), var(--primario));
+    }
+
+    h1 { margin: 0 0 8px; font-size: 27px; font-weight: 800; letter-spacing: -0.4px; line-height: 1.2; }
+    h2 { margin: 26px 0 10px; font-size: 18px; font-weight: 800; }
+
+    .bajada { margin: 0 0 20px; color: var(--tinta-2); font-size: 15.5px; }
+
+    .tarjeta {
+      padding: 16px 18px;
+      background: var(--fondo-2);
+      border-radius: 14px;
+    }
+    .tarjeta + .tarjeta { margin-top: 10px; }
+
+    .aviso {
+      display: flex;
+      gap: 10px;
+      padding: 12px 16px;
+      background: #fff7e8;
+      border-radius: 14px;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    .aviso::before { content: "ⓘ"; flex: none; color: #7a5200; font-weight: 700; }
+
+    .campo { margin-bottom: 18px; }
+
+    .etiqueta { display: block; margin-bottom: 8px; font-size: 16px; font-weight: 700; line-height: 1.35; }
+    .etiqueta .opcional { color: var(--tinta-2); font-weight: 400; }
+
+    input[type="text"], select, textarea {
+      display: block;
+      width: 100%;
+      min-height: 52px;
+      padding: 12px 16px;
+      background: var(--fondo-2);
+      border: 1.5px solid #cfe0ea;
+      border-radius: 14px;
+      font: inherit;
+      font-size: 16px;
+    }
+
+    textarea { min-height: 110px; resize: vertical; }
+
+    input:hover, select:hover, textarea:hover { border-color: var(--primario); }
+    input:focus, select:focus, textarea:focus { background: #ffffff; border-color: var(--primario); }
+    input[aria-invalid="true"], textarea[aria-invalid="true"] { background: var(--error-fondo); border-color: var(--error); }
+
+    .error { display: none; margin-top: 6px; color: var(--error); font-size: 14px; font-weight: 600; }
+    .error.es-visible { display: block; }
+
+    .ayuda { margin: 6px 0 0; color: var(--tinta-2); font-size: 14px; }
+
+    .casilla { display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px; background: var(--fondo-2); border-radius: 14px; font-size: 15px; line-height: 1.45; cursor: pointer; }
+    .casilla input { flex: none; width: 24px; height: 24px; margin: 1px 0 0; accent-color: var(--primario); }
+
+    .opciones { display: grid; gap: 10px; }
+
+    .opcion {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 54px;
+      padding: 8px 16px;
+      background: #ffffff;
+      border: 1.5px solid var(--borde);
+      border-radius: 14px;
+      cursor: pointer;
+    }
+    .opcion:hover { border-color: var(--primario); }
+    .opcion input { position: absolute; opacity: 0; pointer-events: none; }
+    .opcion .tilde { visibility: hidden; color: var(--oscuro); font-weight: 800; }
+    .opcion:has(input:checked) { background: var(--claro); border-color: var(--primario); color: var(--oscuro); font-weight: 600; }
+    .opcion:has(input:checked) .tilde { visibility: visible; }
+    .opcion:has(input:focus-visible) { outline: 3px solid var(--oscuro); outline-offset: 2px; }
+
+    .boton {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 52px;
+      padding: 12px 20px;
+      border: 2px solid transparent;
+      border-radius: 14px;
+      font: inherit;
+      font-size: 16px;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .boton--primario { background: var(--primario); color: #ffffff; }
+    .boton--primario:hover { background: #006ba5; }
+    .boton--secundario { background: #ffffff; border-color: var(--primario); color: var(--primario); }
+    .boton--suave { background: var(--claro); color: var(--oscuro); }
+    .boton--texto { min-height: 44px; padding: 6px 10px; background: none; color: var(--primario); font-size: 15px; }
+    .boton[disabled] { opacity: 0.65; cursor: progress; }
+    .boton + .boton { margin-top: 10px; }
+
+    .fila-botones { display: flex; gap: 10px; margin-top: 22px; }
+    .fila-botones .boton { margin-top: 0; }
+    .fila-botones .boton--texto { flex: 1; }
+
+    .pasos { display: flex; gap: 6px; margin: 0 0 18px; }
+    .pasos span { flex: 1; height: 6px; border-radius: 999px; background: var(--borde); }
+    .pasos span.hecho { background: var(--primario); }
+    .pasos span.actual { background: var(--oscuro); }
+
+    .seq { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+    .seq .opcion { justify-content: center; min-height: 48px; padding: 6px 4px; font-size: 17px; font-weight: 800; }
+    .seq .opcion span.texto { font-size: 14px; font-weight: 500; }
+    .extremos { display: flex; justify-content: space-between; margin-top: 6px; color: var(--tinta-2); font-size: 13px; }
+
+    .sus-cabecera { display: grid; grid-template-columns: minmax(0, 1fr) repeat(5, 44px); gap: 6px; margin-bottom: 8px; color: var(--tinta-2); font-size: 12px; text-align: center; }
+    .sus-cabecera span:first-child { text-align: left; }
+    .sus-item { display: grid; grid-template-columns: minmax(0, 1fr) repeat(5, 44px); align-items: center; gap: 6px; padding: 10px 0; border-bottom: 1px solid var(--borde); font-size: 14.5px; }
+    .sus-item label { display: grid; place-items: center; min-width: 40px; min-height: 44px; border: 1.5px solid var(--borde); border-radius: 10px; cursor: pointer; font-weight: 600; }
+    .sus-item label:hover { border-color: var(--primario); color: var(--primario); }
+    .sus-item input { position: absolute; opacity: 0; pointer-events: none; }
+    .sus-item label:has(input:checked) { background: var(--claro); border-color: var(--primario); color: var(--oscuro); }
+    .sus-item label:has(input:focus-visible) { outline: 3px solid var(--oscuro); outline-offset: 2px; }
+
+    .resultado { width: 100%; min-height: 200px; margin-top: 12px; padding: 12px; background: var(--fondo-2); border: 1.5px solid var(--borde); border-radius: 14px; font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; line-height: 1.5; }
+
+    .barra-tarea {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: none;
+      padding: 10px 14px calc(12px);
+      background: var(--oscuro);
+      color: #ffffff;
+    }
+    .barra-tarea.es-visible { display: block; }
+    .barra-tarea-fila { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; font-size: 14px; font-weight: 700; }
+    .barra-tarea .reloj { padding: 2px 10px; background: rgba(255, 255, 255, 0.16); border-radius: 999px; font-variant-numeric: tabular-nums; }
+    .barra-tarea-botones { display: flex; gap: 8px; }
+    .barra-tarea .boton { min-height: 46px; padding: 8px 12px; font-size: 14.5px; }
+    .barra-tarea .boton--texto { color: var(--claro); }
+
+    .zona-demo {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      z-index: 25;
+      display: none;
+      flex-direction: column;
+      width: 100%;
+      max-width: 560px;
+      background: var(--fondo);
+      transform: translateX(-50%);
+    }
+    .zona-demo.es-visible { display: flex; }
+    .zona-demo .barra-tarea { position: static; }
+    .zona-demo iframe { display: block; flex: 1; width: 100%; min-height: 0; border: 0; background: var(--fondo); }
+
+    .velo {
+      position: fixed;
+      inset: 0;
+      z-index: 30;
+      display: none;
+      padding: 20px;
+      background: rgba(2, 62, 138, 0.55);
+      -webkit-backdrop-filter: blur(3px);
+      backdrop-filter: blur(3px);
+    }
+    .velo.es-visible { display: grid; place-items: center; }
+
+    .velo-tarjeta {
+      width: min(460px, 100%);
+      max-height: 86dvh;
+      overflow-y: auto;
+      padding: 24px 22px;
+      background: var(--fondo);
+      border-radius: 20px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+    .velo-tarjeta .etiqueta-tarea { margin: 0 0 10px; color: var(--primario); font-size: 13px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+    .velo-tarjeta h2 { margin: 0 0 10px; font-size: 19px; }
+    .velo-tarjeta p { margin: 0 0 18px; font-size: 15.5px; line-height: 1.55; }
+
+    .duracion { display: flex; gap: 8px; margin: 4px 0 18px; }
+    .duracion span { display: grid; place-items: center; width: 34px; height: 34px; background: var(--claro); border-radius: 999px; color: var(--oscuro); font-size: 14px; font-weight: 800; }
+    .duracion span.activa { background: var(--primario); color: #ffffff; }
+    .duracion span.hecha { background: var(--exito-fondo); color: var(--exito); }
+
+    .lista-chequeo { margin: 0 0 18px; padding-left: 20px; color: var(--tinta-2); font-size: 15px; }
+    .lista-chequeo li { margin-bottom: 8px; }
+
+    .ok-grande { display: grid; place-items: center; width: 84px; height: 84px; margin: 8px auto 20px; border-radius: 999px; background: var(--exito-fondo); color: var(--exito); font-size: 38px; }
+
+    .nav-volver {
+      margin: 0 0 6px;
+    }
+
+    .nav-volver .boton {
+      width: auto;
+      min-height: 44px;
+      padding: 6px 10px 6px 0;
+      color: var(--primario);
+      font-size: 15px;
+    }
+
+    .nav-volver .boton:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .sus-item.falta {
+      background: var(--error-fondo);
+      box-shadow: inset 3px 0 0 var(--error);
+      border-radius: 8px;
+      scroll-margin-top: 24px;
+    }
+
+    .sus-item.falta > span:first-child {
+      color: var(--error);
+      font-weight: 600;
+    }
+
+    .campo:target,
+    .campo {
+      scroll-margin-top: 24px;
+    }
+
+    .centrado { text-align: center; }
+
+    .pegable { position: relative; }
+    .pegable textarea { padding-right: 56px; }
+
+    @media (max-width: 420px) {
+      .sus-cabecera { grid-template-columns: minmax(0, 1fr) repeat(5, 36px); }
+      .sus-item { grid-template-columns: minmax(0, 1fr) repeat(5, 36px); }
+      .seq { grid-template-columns: repeat(7, 1fr); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <aside class="franja" aria-label="Enlaces del proyecto">Planilla de la prueba de usabilidad · <a href="../index.html">Volver al portafolio</a> · <a href="../demo/">Abrir la demo</a></aside>
+
+  <main class="marco">
+
+    <!-- 1 · Portada -->
+    <section class="pantalla" id="p-inicio">
+      <p class="logo">Prueba de usabilidad · Ubika</p>
+      <h1>Tu opinión sobre Ubika, en 10 a 12 minutos</h1>
+      <p class="bajada">Ubika es una app con información de comercios y servicios de Encarnación: precios, horarios y contacto, en un solo lugar.</p>
+      <div class="tarjeta">
+        <p style="margin:0 0 10px;font-weight:700">Qué vas a hacer</p>
+        <ol class="lista-chequeo" style="margin-bottom:0">
+          <li>Contestar 4 preguntas de perfil (1 minuto).</li>
+          <li>Hacer 4 tareas con la demo, una por vez, con cronómetro.</li>
+          <li>Responder qué tan difícil te pareció cada tarea y un cuestionario final.</li>
+        </ol>
+      </div>
+      <div class="aviso" style="margin-top:14px">No pedimos nombre ni ningún dato personal. Tus respuestas se usan de forma anónima en un trabajo de la UNI.</div>
+      <div class="campo" style="margin-top:22px">
+        <label class="etiqueta" for="participante">Código de participante</label>
+        <input id="participante" type="text" maxlength="12" autocomplete="off" placeholder="El que te pasó el equipo, por ejemplo P1" aria-describedby="ayuda-participante error-participante">
+        <p class="error" id="error-participante" role="alert">Escribí el código que te pasó el equipo (por ejemplo P1).</p>
+        <p class="ayuda" id="ayuda-participante">Solo sirve para organizar las respuestas. No identifica a ninguna persona.</p>
+      </div>
+      <button class="boton boton--primario" type="button" data-ir="consentimiento">Empezar</button>
+    </section>
+
+    <!-- 2 · Consentimiento -->
+    <section class="pantalla" id="p-consentimiento" hidden>
+      <p class="logo">Prueba de usabilidad · Ubika</p>
+      <h1>Antes de empezar: tu consentimiento</h1>
+      <div class="tarjeta">
+        <ol class="lista-chequeo" style="margin:10px 0 0">
+          <li>Esta prueba es parte de un trabajo de la materia <strong>Interacción Hombre-Máquina</strong> de la UNI. Evaluamos la app, no a vos.</li>
+          <li>Vas a usar una demo con datos de ejemplo y a responder preguntas sobre tu experiencia.</li>
+          <li>No registramos tu nombre, teléfono ni ningún dato personal. Las respuestas se publican anonimizadas en el portafolio del curso.</li>
+          <li>Podés dejar la prueba en cualquier momento, sin dar explicaciones.</li>
+          <li>La demo guarda información solo en tu navegador. Al terminar podés borrarla desde Privacidad.</li>
+        </ol>
+      </div>
+      <label class="casilla" style="margin-top:18px">
+        <input type="checkbox" id="acepto" aria-describedby="error-acepto">
+        <span><strong>Entendí y acepto participar.</strong> Puedo abandonar la prueba cuando quiera.</span>
+      </label>
+      <p class="error" id="error-acepto" role="alert">Para continuar, marcá que entendiste y aceptás participar.</p>
+      <div class="fila-botones">
+        <button class="boton boton--texto" type="button" data-ir="inicio">Volver</button>
+        <button class="boton boton--primario" type="button" data-ir="perfil">Continuar</button>
+      </div>
+    </section>
+
+    <!-- 3 · Perfil -->
+    <section class="pantalla" id="p-perfil" hidden>
+      <div class="nav-volver"><button class="boton boton--texto" type="button" id="btn-volver-perfil">← Volver al consentimiento</button></div>
+      <p class="logo">Prueba de usabilidad · Ubika</p>
+      <h1>Un poco de contexto</h1>
+      <p class="bajada">Sirve para saber desde qué experiencia usás la app. No hay respuestas correctas.</p>
+
+      <div class="campo">
+        <label class="etiqueta" for="edad">¿Cuántos años tenés?</label>
+        <select id="edad" aria-describedby="error-edad">
+          <option value="">Elegí una opción</option>
+          <option>17 a 20</option>
+          <option>21 a 24</option>
+          <option>25 a 34</option>
+          <option>35 a 44</option>
+          <option>45 o más</option>
+        </select>
+        <p class="error" id="error-edad" role="alert">Elegí un rango de edad.</p>
+      </div>
+
+      <div class="campo">
+        <span class="etiqueta" id="etiqueta-vinculo">¿Qué relación tenés con Encarnación?</span>
+        <div class="opciones" role="radiogroup" aria-labelledby="etiqueta-vinculo">
+          <label class="opcion"><input type="radio" name="vinculo" value="vivo"><span>Vivo acá</span><span class="tilde">✓</span></label>
+          <label class="opcion"><input type="radio" name="vinculo" value="estudio_o_trabajo"><span>Estudio o trabajo acá</span><span class="tilde">✓</span></label>
+          <label class="opcion"><input type="radio" name="vinculo" value="visito_seguido"><span>Visito seguido</span><span class="tilde">✓</span></label>
+          <label class="opcion"><input type="radio" name="vinculo" value="recien_llegado"><span>Me mudé hace poco</span><span class="tilde">✓</span></label>
+        </div>
+        <p class="error" id="error-vinculo" role="alert">Elegí una opción.</p>
+      </div>
+
+      <div class="campo">
+        <span class="etiqueta" id="etiqueta-frecuencia">Cuando buscás un comercio o servicio (un lugar para comer, una ferretería, un taller), ¿qué tan seguido buscás información antes de ir?</span>
+        <div class="opciones" role="radiogroup" aria-labelledby="etiqueta-frecuencia">
+          <label class="opcion"><input type="radio" name="frecuencia" value="casi_siempre"><span>Casi siempre</span><span class="tilde">✓</span></label>
+          <label class="opcion"><input type="radio" name="frecuencia" value="a_veces"><span>A veces</span><span class="tilde">✓</span></label>
+          <label class="opcion"><input type="radio" name="frecuencia" value="casi_nunca"><span>Casi nunca: voy y listo</span><span class="tilde">✓</span></label>
+        </div>
+        <p class="error" id="error-frecuencia" role="alert">Elegí una opción.</p>
+      </div>
+
+      <div class="campo">
+        <span class="etiqueta" id="etiqueta-apps">¿Cuáles de estas apps usás para buscar lugares? <span class="opcional">(podés marcar varias o ninguna)</span></span>
+        <div class="opciones">
+          <label class="opcion"><input type="checkbox" name="apps" value="Google Maps"><span>Google Maps</span><span class="tilde">✓</span></label>
+          <label class="opcion"><input type="checkbox" name="apps" value="Instagram"><span>Instagram</span><span class="tilde">✓</span></label>
+          <label class="opcion"><input type="checkbox" name="apps" value="Facebook"><span>Facebook</span><span class="tilde">✓</span></label>
+          <label class="opcion"><input type="checkbox" name="apps" value="TripAdvisor u otras guías"><span>TripAdvisor u otras guías</span><span class="tilde">✓</span></label>
+        </div>
+      </div>
+
+      <div class="campo">
+        <span class="etiqueta" id="etiqueta-dispositivo">¿Desde qué dispositivo estás haciendo la prueba?</span>
+        <div class="opciones" role="radiogroup" aria-labelledby="etiqueta-dispositivo">
+          <label class="opcion"><input type="radio" name="dispositivo" value="celular"><span>Desde el celular</span><span class="tilde">✓</span></label>
+          <label class="opcion"><input type="radio" name="dispositivo" value="computadora"><span>Desde una computadora</span><span class="tilde">✓</span></label>
+        </div>
+        <p class="error" id="error-dispositivo" role="alert">Elegí una opción.</p>
+      </div>
+
+      <div class="campo">
+        <span class="etiqueta" id="etiqueta-excluido">¿Estás cursando Interacción Hombre-Máquina o ya participaste en una prueba anterior de Ubika?</span>
+        <div class="opciones" role="radiogroup" aria-labelledby="etiqueta-excluido">
+          <label class="opcion"><input type="radio" name="excluido" value="no"><span>No</span><span class="tilde">✓</span></label>
+          <label class="opcion"><input type="radio" name="excluido" value="si"><span>Sí</span><span class="tilde">✓</span></label>
+        </div>
+        <p class="error" id="error-excluido" role="alert">Elegí una opción.</p>
+      </div>
+
+      <button class="boton boton--primario" type="button" data-ir="tareas">Continuar</button>
+    </section>
+
+    <!-- 3b · Excluido -->
+    <section class="pantalla" id="p-excluido" hidden>
+      <p class="logo">Prueba de usabilidad · Ubika</p>
+      <div class="ok-grande" aria-hidden="true">✓</div>
+      <h1 class="centrado">¡Gracias igual!</h1>
+      <p class="bajada centrado">Esta prueba necesita personas que no hayan participado antes, para que los resultados no se contaminen. No registramos nada de esta sesión.</p>
+      <button class="boton boton--secundario" type="button" onclick="location.reload()">Volver al inicio</button>
+    </section>
+
+    <!-- 4 · Instrucciones -->
+    <section class="pantalla" id="p-tareas" hidden>
+      <div class="nav-volver"><button class="boton boton--texto" type="button" id="btn-volver-tareas">← Volver al perfil</button></div>
+      <p class="logo">Prueba de usabilidad · Ubika</p>
+      <h1>Cómo va a funcionar</h1>
+      <div class="tarjeta">
+        <ol class="lista-chequeo" style="margin:10px 0 0">
+          <li>Vas a hacer <strong>4 tareas con la demo</strong>, una por vez. El enunciado aparece antes de cada una.</li>
+          <li>Hacé cada tarea <strong>como lo harías en la vida real</strong>. No hay forma correcta de responder.</li>
+          <li>El cronómetro corre mientras hacés la tarea y se detiene solo. No es una evaluación tuya: es un dato más.</li>
+          <li>Si algo te confunde, anotalo después en el campo de comentarios: <strong>eso es justo lo que nos sirve</strong>.</li>
+          <li>Usá el mismo dispositivo durante toda la prueba.</li>
+        </ol>
+      </div>
+      <div class="aviso" style="margin-top:14px">Si en algún momento la app no hace lo que esperás, igual seguí: queremos ver dónde se traba.</div>
+      <button class="boton boton--primario" type="button" id="empezar-tareas" style="margin-top:18px">Empezar la primera tarea</button>
+    </section>
+
+    <!-- 5 · Zona de tarea (iframe + barra) -->
+    <div class="zona-demo" id="zona-demo">
+      <div class="barra-tarea" id="barra-tarea">
+        <div class="barra-tarea-fila">
+          <span id="barra-titulo">Tarea 1 de 4</span>
+          <span class="reloj" id="barra-reloj" aria-live="off">00:00</span>
+        </div>
+        <div class="barra-tarea-botones">
+          <button class="boton boton--texto" type="button" id="btn-releer">Leer de nuevo</button>
+          <button class="boton boton--texto" type="button" id="btn-nopude">No pude completarla</button>
+          <button class="boton boton--suave" type="button" id="btn-complete">La completé</button>
+        </div>
+      </div>
+      <iframe id="marco-demo" title="Demo de Ubika"></iframe>
+    </div>
+
+    <!-- Velo con el enunciado de la tarea -->
+    <div class="velo" id="velo" role="dialog" aria-modal="true" aria-labelledby="velo-titulo">
+      <div class="velo-tarjeta">
+        <p class="etiqueta-tarea" id="velo-etiqueta">Tarea 1 de 4</p>
+        <h2 id="velo-titulo">Enunciado</h2>
+        <p id="velo-texto">—</p>
+        <button class="boton boton--primario" type="button" id="btn-empezar-tarea">Empezar la tarea</button>
+      </div>
+    </div>
+
+    <!-- 6 · Preguntas posteriores a cada tarea -->
+    <section class="pantalla" id="p-post" hidden>
+      <div class="nav-volver"><button class="boton boton--texto" type="button" id="btn-volver-post">← Volver a la tarea anterior</button></div>
+      <p class="logo">Prueba de usabilidad · Ubika</p>
+      <div class="pasos" id="pasos" aria-hidden="true"></div>
+      <h1 id="post-titulo">Sobre la tarea que acabás de hacer</h1>
+      <div class="campo" id="zona-estado">
+        <span class="etiqueta" id="etiqueta-estado">¿Cómo la completaste?</span>
+        <div class="opciones" role="radiogroup" aria-labelledby="etiqueta-estado">
+          <label class="opcion"><input type="radio" name="estado" value="autonoma"><span>Solo/a, sin ayuda de nadie</span><span class="tilde">✓</span></label>
+          <label class="opcion"><input type="radio" name="estado" value="asistida"><span>Con ayuda de alguien o mirando una pista</span><span class="tilde">✓</span></label>
+        </div>
+        <p class="error" id="error-estado" role="alert">Contá cómo la completaste.</p>
+      </div>
+      <div class="campo" id="zona-traba" hidden>
+        <label class="etiqueta" for="traba">¿En qué te trabaste o hasta dónde llegaste?</label>
+        <textarea id="traba" maxlength="300" aria-describedby="error-traba"></textarea>
+        <p class="error" id="error-traba" role="alert">Contanos brevemente qué pasó.</p>
+      </div>
+      <div class="campo" id="zona-respuesta">
+        <label class="etiqueta" for="respuesta" id="etiqueta-respuesta">Respuesta de la tarea</label>
+        <textarea id="respuesta" maxlength="300" aria-describedby="error-respuesta"></textarea>
+        <p class="error" id="error-respuesta" role="alert">Escribí tu respuesta a la tarea.</p>
+      </div>
+      <div class="campo">
+        <span class="etiqueta" id="etiqueta-seq">¿Qué tan fácil te resultó esta tarea?</span>
+        <div class="seq opciones" role="radiogroup" aria-labelledby="etiqueta-seq" id="seq-grupo">
+          <label class="opcion"><input type="radio" name="seq" value="1"><span>1</span></label>
+          <label class="opcion"><input type="radio" name="seq" value="2"><span>2</span></label>
+          <label class="opcion"><input type="radio" name="seq" value="3"><span>3</span></label>
+          <label class="opcion"><input type="radio" name="seq" value="4"><span>4</span></label>
+          <label class="opcion"><input type="radio" name="seq" value="5"><span>5</span></label>
+          <label class="opcion"><input type="radio" name="seq" value="6"><span>6</span></label>
+          <label class="opcion"><input type="radio" name="seq" value="7"><span>7</span></label>
+        </div>
+        <p class="extremos"><span>1 · Muy difícil</span><span>7 · Muy fácil</span></p>
+        <p class="error" id="error-seq" role="alert">Elegí del 1 al 7.</p>
+      </div>
+      <div class="campo">
+        <label class="etiqueta" for="comentarios-tarea">¿Qué te resultó confuso, lento o te hizo dudar? <span class="opcional">(opcional)</span></label>
+        <textarea id="comentarios-tarea" maxlength="300" placeholder="Por ejemplo: «no sabía si tocaba tal botón», «esperaba otra cosa», etc."></textarea>
+      </div>
+      <button class="boton boton--primario" type="button" id="btn-seguir">Continuar</button>
+    </section>
+
+    <!-- 7 · SUS -->
+    <section class="pantalla" id="p-sus" hidden>
+      <div class="nav-volver"><button class="boton boton--texto" type="button" id="btn-volver-sus">← Volver a la última tarea</button></div>
+      <p class="logo">Prueba de usabilidad · Ubika</p>
+      <h1>Para terminar: tu opinión general</h1>
+      <p class="bajada">Pensá en la app completa. Marcá cuánto estás de acuerdo con cada frase, del 1 (totalmente en desacuerdo) al 5 (totalmente de acuerdo).</p>
+      <div class="sus-cabecera">
+        <span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+      </div>
+      <div id="sus-lista"></div>
+      <p class="error" id="error-sus" role="alert">Respondé las 10 frases para continuar.</p>
+      <button class="boton boton--primario" type="button" id="btn-sus">Continuar</button>
+    </section>
+
+    <!-- 8 · Comentarios finales -->
+    <section class="pantalla" id="p-final" hidden>
+      <div class="nav-volver"><button class="boton boton--texto" type="button" id="btn-volver-final">← Volver al cuestionario</button></div>
+      <p class="logo">Prueba de usabilidad · Ubika</p>
+      <h1>Últimas tres preguntas</h1>
+      <div class="campo">
+        <label class="etiqueta" for="c-facil">¿Qué fue lo más fácil de usar?</label>
+        <textarea id="c-facil" maxlength="300"></textarea>
+      </div>
+      <div class="campo">
+        <label class="etiqueta" for="c-dificil">¿Qué fue lo más difícil o lo que cambiarías?</label>
+        <textarea id="c-dificil" maxlength="300"></textarea>
+      </div>
+      <div class="campo">
+        <label class="etiqueta" for="c-recomendar">¿Le recomendarías Ubika a alguien recién llegado a Encarnación? ¿Por qué?</label>
+        <textarea id="c-recomendar" maxlength="300"></textarea>
+      </div>
+      <button class="boton boton--primario" type="button" id="btn-final">Terminar la prueba</button>
+    </section>
+
+    <!-- 9 · Listo -->
+    <section class="pantalla" id="p-listo" hidden>
+      <p class="logo">Prueba de usabilidad · Ubika</p>
+      <div class="ok-grande" aria-hidden="true">✓</div>
+      <h1 class="centrado">¡Listo! Gracias por tu tiempo</h1>
+      <p class="bajada centrado">Tu respuesta ya está completa. Ahora mandala al equipo para poder analizarla.</p>
+      <div class="duracion" id="duracion-final" aria-hidden="true"></div>
+      <button class="boton boton--primario" type="button" id="btn-whatsapp">Enviar por WhatsApp</button>
+      <button class="boton boton--secundario" type="button" id="btn-copiar">Copiar el resultado</button>
+      <button class="boton boton--secundario" type="button" id="btn-descargar">Descargar la respuesta (.json)</button>
+      <div class="pegable">
+        <label class="etiqueta" for="resultado" style="margin-top:16px">Resultado para pegar en el chat</label>
+        <textarea id="resultado" class="resultado" readonly></textarea>
+      </div>
+      <p class="ayuda centrado" style="margin-top:12px">Con cualquiera de las tres opciones alcanza. Si ninguna funciona, escribinos y lo resolvemos.</p>
+      <p class="ayuda centrado" style="margin-top:20px">¿Otra persona va a hacer la prueba en este dispositivo? Recargá esta página: la demo se limpia sola para el próximo participante.</p>
+    </section>
+
+  </main>
+
+  <script>
+  (function () {
+    "use strict";
+
+    /* ---------- Definición de las tareas (escenarios, sin nombrar pantallas ni botones) ---------- */
+
+    var TAREAS = [
+      {
+        id: "t1",
+        nombre: "Cenar algo esta noche",
+        escenario: "Es viernes a la noche y tenés hambre. Querés cenar algo en Encarnación, pero antes de salir querés saber cuánto vas a gastar y hasta qué hora está abierto el lugar. Buscá una opción que te convenza.",
+        pregunta: "¿A qué lugar irías, más o menos cuánto gastarías y hasta qué hora está abierto?"
+      },
+      {
+        id: "t2",
+        nombre: "Elegir un almuerzo con presupuesto",
+        escenario: "Mañana almuerzan dos personas y no querés gastar más de Gs. 100.000 en total. Compará al menos dos lugares para decidir cuál conviene y guardá el que elijas para encontrarlo mañana.",
+        pregunta: "¿Cuál lugar elegiste y por qué? ¿Cuánto gastarían las dos personas?"
+      },
+      {
+        id: "t3",
+        nombre: "Contar una experiencia",
+        escenario: "La semana pasada compraste en la Panadería Central y la atención fue muy buena. Contá tu experiencia para que otras personas sepan qué esperar, y comprobá que quedó publicada.",
+        pregunta: "¿Qué calificación le diste y dónde se ve publicada tu reseña?"
+      },
+      {
+        id: "t4",
+        nombre: "Avisar de un precio desactualizado",
+        escenario: "Ayer compraste banana en la Frutería A y te cobraron Gs. 11.000 el kilo, pero en la app figura Gs. 8.000. Hacé lo que harías para que a otra persona no le pase lo mismo.",
+        pregunta: "¿Qué hiciste y qué creés que pasa después con esa información?"
+      }
+    ];
+
+    var SUS = [
+      "Creo que usaré este sistema con frecuencia.",
+      "Encontré el sistema innecesariamente complejo.",
+      "Creo que el sistema fue fácil de usar.",
+      "Creo que necesitaría la ayuda de una persona técnica para poder usar este sistema.",
+      "Creo que las varias funciones del sistema estuvieron bien integradas.",
+      "Creo que había demasiada inconsistencia en este sistema.",
+      "Creo que la mayoría de las personas aprenderían a usar este sistema rápidamente.",
+      "Encontré el sistema muy engorroso de usar.",
+      "Me sentí muy seguro/a usando el sistema.",
+      "Necesité aprender muchas cosas antes de poder empezar a usar este sistema."
+    ];
+
+    var ACCIONES_UBIKA = ["guardar", "visita", "rese\u00f1a", "reporte", "sitio", "buscar", "como-llegar", "compartir", "eliminar-resena"];
+
+    /* ---------- Estado ---------- */
+
+    var CLAVE = "ubika.prueba.v1";
+    var s = nuevaSesion();
+
+    function nuevaSesion() {
+      return {
+        pantalla: "inicio",
+        participante: "",
+        perfil: null,
+        tareas: [],
+        actual: 0,
+        sus: null,
+        comentarios: { facil: "", dificil: "", recomendar: "" },
+        inicio: null,
+        fin: null
+      };
+    }
+
+    try {
+      var guardado = sessionStorage.getItem(CLAVE);
+      if (guardado) s = Object.assign(nuevaSesion(), JSON.parse(guardado));
+    } catch (e) { /* sin almacenamiento */ }
+
+    function persistir() {
+      try { sessionStorage.setItem(CLAVE, JSON.stringify(s)); } catch (e) { /* sin almacenamiento */ }
+    }
+
+    var $ = function (id) { return document.getElementById(id); };
+    var marco = $("marco-demo");
+
+    /* ---------- Pantallas ---------- */
+
+    function mostrar(id) {
+      s.pantalla = id;
+      persistir();
+      ["inicio", "consentimiento", "perfil", "excluido", "tareas", "post", "sus", "final", "listo"].forEach(function (p) {
+        $("p-" + p).hidden = p !== id;
+      });
+      var enDemo = id === "demo";
+      $("zona-demo").classList.toggle("es-visible", enDemo);
+      window.scrollTo(0, 0);
+      var pantalla = $("p-" + id);
+      var destino = pantalla ? pantalla.querySelector("h1") : null;
+      if (destino) {
+        destino.setAttribute("tabindex", "-1");
+        destino.focus({ preventScroll: true });
+      }
+    }
+
+    document.addEventListener("click", function (e) {
+      var boton = e.target.closest("[data-ir]");
+      if (!boton) return;
+      var destino = boton.dataset.ir;
+      if (destino === "consentimiento") {
+        var codigo = $("participante").value.trim();
+        if (!codigo) { error("participante", true); $("participante").focus(); return; }
+        error("participante", false);
+        s.participante = codigo;
+        s.inicio = new Date().toISOString();
+        persistir();
+      } else if (destino === "perfil") {
+        if (!$("acepto").checked) { error("acepto", true); $("acepto").focus(); return; }
+        error("acepto", false);
+      } else if (destino === "tareas") {
+        var perfil = leerPerfil();
+        if (!perfil) return;
+        if (perfil.excluido === "si") { s.excluida = true; persistir(); mostrar("excluido"); return; }
+        s.perfil = perfil;
+        persistir();
+      }
+      mostrar(destino);
+    });
+
+    function error(id, visible) {
+      var zona = $("error-" + id);
+      if (zona) zona.classList.toggle("es-visible", visible);
+      return !visible;
+    }
+
+    function enfocarPrimerError(contenedor) {
+      var ambito = contenedor || document;
+      var zona = ambito.querySelector('[aria-invalid="true"]') || ambito.querySelector(".error.es-visible");
+      if (!zona) return;
+      var destino = zona.closest(".campo") || zona;
+      destino.scrollIntoView({ block: "center", behavior: "smooth" });
+      if (zona.focus) zona.focus({ preventScroll: true });
+    }
+
+    function marcar(radio, visible) {
+      error(radio, visible);
+      var input = document.querySelector('input[name="' + radio + '"]');
+      if (input) input.setAttribute("aria-invalid", visible ? "true" : "false");
+    }
+
+    function valor(nombre) {
+      var elegido = document.querySelector('input[name="' + nombre + '"]:checked');
+      return elegido ? elegido.value : "";
+    }
+
+    function leerPerfil() {
+      var ok = true;
+      var edad = $("edad").value;
+      if (!edad) { error("edad", true); ok = false; } else error("edad", false);
+      ["vinculo", "frecuencia", "dispositivo", "excluido"].forEach(function (nombre) {
+        if (!valor(nombre)) { marcar(nombre, true); ok = false; } else marcar(nombre, false);
+      });
+      if (!ok) {
+        enfocarPrimerError($("p-perfil"));
+        return null;
+      }
+      return {
+        edad: edad,
+        vinculo: valor("vinculo"),
+        frecuencia: valor("frecuencia"),
+        apps: Array.prototype.map.call(document.querySelectorAll('input[name="apps"]:checked'), function (i) { return i.value; }),
+        dispositivo: valor("dispositivo"),
+        excluido: valor("excluido")
+      };
+    }
+
+    /* ---------- Tareas ---------- */
+
+    var temporizador = null;
+    var eventos = [];
+    var demoLista = false;
+
+    $("empezar-tareas").addEventListener("click", function () {
+      s.actual = 0;
+      s.tareas = [];
+      persistir();
+      if (!marco.getAttribute("src")) marco.setAttribute("src", "../demo/");
+      prepararTarea();
+    });
+
+    function prepararTarea() {
+      mostrar("demo");
+      $("barra-titulo").textContent = "Tarea " + (s.actual + 1) + " de " + TAREAS.length + " · " + TAREAS[s.actual].nombre;
+      $("velo-etiqueta").textContent = "Tarea " + (s.actual + 1) + " de " + TAREAS.length;
+      $("velo-titulo").textContent = TAREAS[s.actual].nombre;
+      $("velo-texto").textContent = TAREAS[s.actual].escenario;
+      $("btn-empezar-tarea").textContent = s.actual === 0 ? "Empezar la tarea" : "Empezar la siguiente tarea";
+      $("velo").classList.add("es-visible");
+      $("barra-reloj").textContent = "00:00";
+      $("barra-tarea").classList.remove("es-visible");
+      $("btn-complete").disabled = true;
+      $("btn-nopude").disabled = true;
+      $("btn-releer").disabled = true;
+      eventos = [];
+      $("btn-empezar-tarea").focus();
+    }
+
+    $("btn-empezar-tarea").addEventListener("click", function () {
+      $("velo").classList.remove("es-visible");
+      $("barra-tarea").classList.add("es-visible");
+      $("btn-complete").disabled = false;
+      $("btn-nopude").disabled = false;
+      $("btn-releer").disabled = false;
+      s.tareas[s.actual] = { id: TAREAS[s.actual].id, inicio: Date.now() };
+      persistir();
+      arrancarReloj();
+      try { marco.contentWindow.focus(); } catch (e) { /* foco del marco */ }
+    });
+
+    $("btn-releer").addEventListener("click", function () {
+      $("velo").classList.add("es-visible");
+      $("btn-empezar-tarea").textContent = "Seguir con la tarea";
+      $("btn-empezar-tarea").focus();
+    });
+
+    function arrancarReloj() {
+      detenerReloj();
+      temporizador = setInterval(function () {
+        var t = s.tareas[s.actual];
+        if (!t || !t.inicio) return;
+        var segundos = Math.max(0, Math.round((Date.now() - t.inicio) / 1000));
+        $("barra-reloj").textContent = dos(segundos / 60) + ":" + dos(segundos % 60);
+      }, 500);
+    }
+
+    function detenerReloj() {
+      if (temporizador) clearInterval(temporizador);
+      temporizador = null;
+    }
+
+    function dos(n) { n = Math.floor(n); return (n < 10 ? "0" : "") + n; }
+
+    function cerrarTarea(estado) {
+      detenerReloj();
+      var t = s.tareas[s.actual];
+      t.estado = estado;
+      t.tiempo = Math.max(1, Math.round((Date.now() - t.inicio) / 1000));
+      t.eventos = resumenEventos(eventos);
+      persistir();
+      $("zona-demo").classList.remove("es-visible");
+      preguntasPost(estado);
+      mostrar("post");
+    }
+
+    $("btn-complete").addEventListener("click", function () { cerrarTarea("completada"); });
+    $("btn-nopude").addEventListener("click", function () { cerrarTarea("no_completada"); });
+
+    function guardarPost() {
+      var t = s.tareas[s.actual];
+      if (!t) return;
+      if (t.estado === "completada") t.estadoFinal = valor("estado") || t.estadoFinal || "";
+      var seq = Number(valor("seq"));
+      if (seq) t.seq = seq;
+      t.respuesta = $("respuesta").value.trim();
+      t.traba = $("traba").value.trim();
+      t.comentarios = $("comentarios-tarea").value.trim();
+      persistir();
+    }
+
+    function preguntasPost(estado) {
+      var t = s.tareas[s.actual] || {};
+      $("post-titulo").textContent = "Sobre la tarea " + (s.actual + 1) + ": " + TAREAS[s.actual].nombre;
+      var termino = estado === "completada";
+      $("zona-estado").hidden = !termino;
+      $("zona-traba").hidden = termino;
+      $("zona-respuesta").hidden = !termino;
+      $("etiqueta-respuesta").textContent = TAREAS[s.actual].pregunta;
+      $("respuesta").value = t.respuesta || "";
+      $("traba").value = t.traba || "";
+      $("comentarios-tarea").value = t.comentarios || "";
+      document.querySelectorAll('#p-post input[type="radio"]').forEach(function (i) { i.checked = false; });
+      if (termino && t.estadoFinal) {
+        var radioEstado = document.querySelector('input[name="estado"][value="' + t.estadoFinal + '"]');
+        if (radioEstado) radioEstado.checked = true;
+      }
+      if (t.seq) {
+        var radioSeq = document.querySelector('input[name="seq"][value="' + t.seq + '"]');
+        if (radioSeq) radioSeq.checked = true;
+      }
+      $("btn-volver-post").hidden = s.actual === 0;
+      $("respuesta").setAttribute("placeholder", "Contá tu decisión en una o dos frases.");
+      var pasos = "";
+      for (var i = 0; i < TAREAS.length; i += 1) {
+        pasos += "<span class='" + (i < s.actual ? "hecha" : i === s.actual ? "activa" : "") + "'></span>";
+      }
+      $("pasos").innerHTML = pasos;
+      error("estado", false); error("respuesta", false); error("seq", false); error("traba", false);
+      document.querySelectorAll("#p-post textarea, #p-post input").forEach(function (el) { el.removeAttribute("aria-invalid"); });
+    }
+
+    $("btn-seguir").addEventListener("click", function () {
+      var t = s.tareas[s.actual];
+      var termino = t.estado === "completada";
+      var ok = true;
+      if (termino && !valor("estado")) { marcar("estado", true); ok = false; } else if (termino) marcar("estado", false);
+      if (termino && !$("respuesta").value.trim()) { error("respuesta", true); $("respuesta").setAttribute("aria-invalid", "true"); ok = false; }
+      else if (termino) error("respuesta", false);
+      if (!termino && !$("traba").value.trim()) { error("traba", true); $("traba").setAttribute("aria-invalid", "true"); ok = false; }
+      else if (!termino) error("traba", false);
+      if (!valor("seq")) { marcar("seq", true); ok = false; } else marcar("seq", false);
+      if (!ok) {
+        enfocarPrimerError($("p-post"));
+        return;
+      }
+      t.estadoFinal = termino ? valor("estado") : "no_completada";
+      t.seq = Number(valor("seq"));
+      t.respuesta = $("respuesta").value.trim();
+      t.traba = $("traba").value.trim();
+      t.comentarios = $("comentarios-tarea").value.trim();
+      persistir();
+      s.actual += 1;
+      while (s.actual < TAREAS.length && s.tareas[s.actual] && s.tareas[s.actual].tiempo) {
+        preguntasPost(s.tareas[s.actual].estado || "completada");
+        mostrar("post");
+        return;
+      }
+      if (s.actual < TAREAS.length) prepararTarea();
+      else { prepararSus(); mostrar("sus"); }
+    });
+
+    /* ---------- SUS ---------- */
+
+    (function armarSus() {
+      var lista = $("sus-lista");
+      SUS.forEach(function (texto, i) {
+        var fila = document.createElement("div");
+        fila.className = "sus-item";
+        var etiqueta = document.createElement("span");
+        etiqueta.textContent = (i + 1) + ". " + texto;
+        fila.appendChild(etiqueta);
+        for (var n = 1; n <= 5; n += 1) {
+          var etiquetaOpcion = document.createElement("label");
+          etiquetaOpcion.innerHTML = "<input type='radio' name='sus-" + i + "' value='" + n + "'><span>" + n + "</span>";
+          fila.appendChild(etiquetaOpcion);
+        }
+        lista.appendChild(fila);
+      });
+    })();
+
+    function prepararSus() {
+      var guardadas = (s.sus && s.sus.respuestas) || [];
+      for (var i = 0; i < SUS.length; i += 1) {
+        var valorGuardado = guardadas[i] || "";
+        var radio = valorGuardado ? document.querySelector('input[name="sus-' + i + '"][value="' + valorGuardado + '"]') : null;
+        Array.prototype.forEach.call(document.querySelectorAll('input[name="sus-' + i + '"]'), function (el) { el.checked = false; });
+        if (radio) radio.checked = true;
+        var fila = document.querySelectorAll(".sus-item")[i];
+        if (fila) fila.classList.remove("falta");
+      }
+      error("sus", false);
+    }
+
+    $("btn-sus").addEventListener("click", function () {
+      var respuestas = [];
+      var faltan = [];
+      for (var i = 0; i < SUS.length; i += 1) {
+        var elegido = document.querySelector('input[name="sus-' + i + '"]:checked');
+        if (elegido) respuestas.push(Number(elegido.value));
+        else faltan.push(i + 1);
+      }
+      if (faltan.length) {
+        $("error-sus").textContent = faltan.length === 1
+          ? "Falta la respuesta " + faltan[0] + ". Marcá una opción del 1 al 5."
+          : "Faltan las respuestas " + faltan.slice(0, -1).join(", ") + " y " + faltan[faltan.length - 1] + ". Marcá una opción del 1 al 5.";
+        error("sus", true);
+        Array.prototype.forEach.call(document.querySelectorAll(".sus-item"), function (fila, indice) {
+          fila.classList.toggle("falta", faltan.indexOf(indice + 1) !== -1);
+        });
+        var primera = document.querySelector(".sus-item.falta");
+        if (primera) primera.scrollIntoView({ block: "center", behavior: "smooth" });
+        return;
+      }
+      error("sus", false);
+      document.querySelectorAll(".sus-item").forEach(function (fila) { fila.classList.remove("falta"); });
+      s.sus = { respuestas: respuestas, puntaje: puntajeSus(respuestas) };
+      persistir();
+      mostrar("final");
+    });
+
+    document.addEventListener("change", function (e) {
+      var el = e.target;
+      if (el && el.name && el.name.indexOf("sus-") === 0) {
+        var fila = el.closest(".sus-item");
+        if (fila) fila.classList.remove("falta");
+      }
+    });
+
+    function puntajeSus(respuestas) {
+      var total = 0;
+      for (var i = 0; i < respuestas.length; i += 1) {
+        total += i % 2 === 0 ? respuestas[i] - 1 : 5 - respuestas[i];
+      }
+      return total * 2.5;
+    }
+
+    /* ---------- Navegación hacia atrás ---------- */
+
+    $("btn-volver-perfil").addEventListener("click", function () { mostrar("consentimiento"); });
+    $("btn-volver-tareas").addEventListener("click", function () { mostrar("perfil"); });
+    $("btn-volver-final").addEventListener("click", function () { prepararSus(); mostrar("sus"); });
+    $("btn-volver-sus").addEventListener("click", function () {
+      s.actual = TAREAS.length - 1;
+      var t = s.tareas[s.actual] || {};
+      preguntasPost(t.estado || "completada");
+      mostrar("post");
+    });
+    $("btn-volver-post").addEventListener("click", function () {
+      guardarPost();
+      if (s.actual > 0) {
+        s.actual -= 1;
+        var t = s.tareas[s.actual] || {};
+        preguntasPost(t.estado || "completada");
+        mostrar("post");
+      }
+    });
+
+    $("btn-final").addEventListener("click", function () {
+      s.comentarios = { facil: $("c-facil").value.trim(), dificil: $("c-dificil").value.trim(), recomendar: $("c-recomendar").value.trim() };
+      s.fin = new Date().toISOString();
+      persistir();
+      var resultado = armarResultado();
+      $("resultado").value = resultado;
+      var marcas = "";
+      for (var i = 0; i < TAREAS.length; i += 1) marcas += "<span class='hecha'></span>";
+      $("duracion-final").innerHTML = marcas;
+      mostrar("listo");
+      $("btn-whatsapp").setAttribute("data-texto", resultado);
+      $("btn-copiar").setAttribute("data-texto", resultado);
+      $("btn-descargar").setAttribute("data-texto", resultado);
+      $("btn-whatsapp").focus();
+    });
+
+    /* ---------- Resultado ---------- */
+
+    function resumenEventos(evts) {
+      var resumen = { vistas: 0, volver: 0, validaciones: 0, sin_resultados: 0, acciones: 0, pantallas: [] };
+      evts.forEach(function (ev) {
+        if (ev.evento === "vista") { resumen.vistas += 1; if (resumen.pantallas.length < 40) resumen.pantallas.push(ev.detalle ? ev.detalle.ruta : ""); }
+        else if (ev.evento === "volver") resumen.volver += 1;
+        else if (ev.evento === "validacion") resumen.validaciones += 1;
+        else if (ev.evento === "sin-resultados") resumen.sin_resultados += 1;
+        else if (ACCIONES_UBIKA.indexOf(ev.evento) !== -1) resumen.acciones += 1;
+      });
+      return resumen;
+    }
+
+    function armarResultado() {
+      var tareas = s.tareas.map(function (t) {
+        return {
+          id: t.id,
+          estado: t.estadoFinal,
+          tiempo_s: t.tiempo,
+          seq: t.seq,
+          respuesta: t.respuesta || t.traba || "",
+          comentarios: t.comentarios || "",
+          eventos: t.eventos || { vistas: 0, volver: 0, validaciones: 0, sin_resultados: 0, acciones: 0, pantallas: [] }
+        };
+      });
+      var duracion = s.fin && s.inicio ? Math.round((new Date(s.fin) - new Date(s.inicio)) / 1000) : 0;
+      var datos = {
+        formato: "ubika-prueba/v1",
+        participante: s.participante,
+        inicio: s.inicio,
+        duracion_s: duracion,
+        perfil: s.perfil,
+        tareas: tareas,
+        sus: s.sus,
+        comentarios: s.comentarios,
+        fuente: "respuesta de participante"
+      };
+      return JSON.stringify(datos, null, 1);
+    }
+
+    document.addEventListener("click", function (e) {
+      var boton = e.target.closest("#btn-whatsapp, #btn-copiar, #btn-descargar");
+      if (!boton) return;
+      var texto = boton.getAttribute("data-texto") || $("resultado").value;
+      if (boton.id === "btn-whatsapp") {
+        var mensaje = "Respuesta de la prueba de Ubika (" + s.participante + "):\n" + texto;
+        window.open("https://wa.me/?text=" + encodeURIComponent(mensaje), "_blank", "noopener");
+      } else if (boton.id === "btn-copiar") {
+        var area = $("resultado");
+        area.select();
+        var copiado = false;
+        try { copiado = document.execCommand("copy"); } catch (err) { copiado = false; }
+        if (!copiado && navigator.clipboard) navigator.clipboard.writeText(texto).catch(function () {});
+        area.setSelectionRange(0, 0);
+        area.blur();
+      } else if (boton.id === "btn-descargar") {
+        var blob = new Blob([texto], { type: "application/json" });
+        var enlace = document.createElement("a");
+        enlace.href = URL.createObjectURL(blob);
+        enlace.download = "ubika-" + (s.participante || "respuesta") + ".json";
+        document.body.appendChild(enlace);
+        enlace.click();
+        enlace.remove();
+        setTimeout(function () { URL.revokeObjectURL(enlace.href); }, 4000);
+      }
+    });
+
+    /* ---------- Eventos de la demo ---------- */
+
+    window.addEventListener("message", function (e) {
+      if (!e.data || e.data.origen !== "ubika-demo") return;
+      if (e.data.tipo === "listo") {
+        if (!demoLista) {
+          demoLista = true;
+          try { marco.contentWindow.postMessage({ tipo: "ubika-reiniciar" }, location.origin); } catch (err) { /* marco */ }
+        }
+        return;
+      }
+      if (e.data.tipo === "evento") eventos.push({ evento: e.data.evento, detalle: e.data.detalle });
+    });
+
+    /* ---------- Arranque ---------- */
+
+    function reanudar() {
+      if (s.pantalla === "demo" || s.pantalla === "post") {
+        s.actual = Math.min(s.actual, TAREAS.length - 1);
+        var t = s.tareas[s.actual];
+        if (s.pantalla === "post" && t && t.tiempo) {
+          preguntasPost(t.estado || "completada");
+          mostrar("post");
+        } else {
+          prepararTarea();
+        }
+        return;
+      }
+      if (s.pantalla === "sus") { prepararSus(); mostrar("sus"); return; }
+      if (s.pantalla === "final") {
+        $("c-facil").value = (s.comentarios && s.comentarios.facil) || "";
+        $("c-dificil").value = (s.comentarios && s.comentarios.dificil) || "";
+        $("c-recomendar").value = (s.comentarios && s.comentarios.recomendar) || "";
+        mostrar("final");
+        return;
+      }
+      mostrar(s.pantalla);
+    }
+
+    reanudar();
+    if (s.participante) $("participante").value = s.participante;
+  })();
+  </script>
+</body>
+</html>

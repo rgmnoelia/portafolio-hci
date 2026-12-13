@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ubika · Portafolio de HCI</title>
-  <meta name="description" content="Portafolio del proyecto de Interacción Hombre-Máquina: investigación, definición, ideación, prototipado y evaluaciones.">
+  <meta name="description" content="Portafolio del proyecto de Interacción Hombre-Máquina: investigación, definición, ideación, prototipado, demo funcional, prueba de usabilidad y reflexión.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -23,6 +23,9 @@
           <li><a href="#ideacion">Ideación</a></li>
           <li><a href="#prototipo">Prototipo</a></li>
           <li><a href="#evaluacion">Evaluación</a></li>
+          <li><a href="#demo">Demo</a></li>
+          <li><a href="#prueba">Prueba</a></li>
+          <li><a href="#reflexion">Reflexión</a></li>
         </ul>
       </nav>
     </div>
@@ -34,21 +37,37 @@
       <div class="contenedor">
         <h1>Ubika</h1>
         <p class="bajada">Información clara, actualizada y centralizada sobre comercios y servicios de Encarnación, para que decidir dónde ir no dependa del primero que aparece.</p>
+        <div class="accesos">
+          <a class="boton-portada" href="demo/">Probar la demo funcional</a>
+          <a class="boton-portada boton-portada--borde" href="https://www.figma.com/design/0PUd0LPRQL0wdZPy3THFDq/hci-wireframes?node-id=63-2">Ver los wireframes en Figma</a>
+        </div>
         <dl class="meta">
           <div><dt>Integrantes</dt><dd>Heber Aranda · Matías Mareco · Noelia Rotela</dd></div>
-          <div><dt>Rol</dt><dd>Investigación, definición, ideación y prototipado</dd></div>
-          <div><dt>Fecha</dt><dd>26 de noviembre de 2026</dd></div>
+          <div><dt>Rol</dt><dd>Investigación, diseño, prototipado y evaluación</dd></div>
+          <div><dt>Entregas</dt><dd>Parcial: 26 de noviembre de 2026 · Final: 14 de diciembre de 2026</dd></div>
         </dl>
         <figure>
-          <img src="img/alta_fidelidad/alta_01_inicio.png" alt="Pantalla de Inicio del prototipo de alta fidelidad, con recomendaciones de lugares y categorías.">
-          <figcaption>Fig: pantalla de Inicio del prototipo de alta fidelidad.</figcaption>
+          <img src="img/demo/hero-demo.webp" alt="Tres pantallas de la demo de Ubika: inicio con categorías, resultados de búsqueda y la ficha de un lugar con precio y horario." width="989" height="680">
+          <figcaption>Fig: la demo funcional de Ubika, recorrida en la sección 7.</figcaption>
         </figure>
+        <nav aria-label="Índice del portafolio">
+          <ol class="indice">
+            <li><a href="#investigacion"><strong>2</strong>Investigación</a></li>
+            <li><a href="#definicion"><strong>3</strong>Definición del problema</a></li>
+            <li><a href="#ideacion"><strong>4</strong>Ideación</a></li>
+            <li><a href="#prototipo"><strong>5</strong>Evolución del prototipo</a></li>
+            <li><a href="#evaluacion"><strong>6</strong>Evaluaciones</a></li>
+            <li><a href="#demo"><strong>7</strong>Demo funcional</a></li>
+            <li><a href="#prueba"><strong>8</strong>Prueba con la demo</a></li>
+            <li><a href="#reflexion"><strong>9</strong>Reflexión final</a></li>
+          </ol>
+        </nav>
       </div>
     </section>
 
     <section class="seccion" id="investigacion">
       <div class="contenedor">
-        <p class="etiqueta">1 · Empatizar</p>
+        <p class="etiqueta">Sección 2 · Empatizar</p>
         <h2>Investigación</h2>
         <p class="intro">Antes de proponer una solución necesitábamos confirmar si la dispersión y desactualización de la información sobre comercios locales era un problema real y no una suposición del equipo.</p>
 
@@ -118,7 +137,7 @@
 
     <section class="seccion seccion-clara" id="definicion">
       <div class="contenedor">
-        <p class="etiqueta">2 · Definir</p>
+        <p class="etiqueta">Sección 3 · Definir</p>
         <h2>Definición del problema</h2>
 
         <figure class="cita">
@@ -127,18 +146,18 @@
         </figure>
 
         <div class="rejilla">
-          <article class="tarjeta"><h4>Punto de vista</h4><p>Los usuarios necesitan encontrar información actualizada y reunida en un solo lugar sobre los lugares y comercios, porque pueden perder tiempo y dinero si van al primero que encuentran sin tener otras opciones.</p></article>
-          <article class="tarjeta"><h4>¿Cómo podríamos...?</h4><p>¿Cómo podríamos tener toda la información organizada y actualizada sobre los lugares y comercios?</p></article>
+          <article class="tarjeta"><h3>Punto de vista</h3><p>Los usuarios necesitan encontrar información actualizada y reunida en un solo lugar sobre los lugares y comercios, porque pueden perder tiempo y dinero si van al primero que encuentran sin tener otras opciones.</p></article>
+          <article class="tarjeta"><h3>¿Cómo podríamos...?</h3><p>¿Cómo podríamos tener toda la información organizada y actualizada sobre los lugares y comercios?</p></article>
         </div>
 
-        <h3>Persona y mapa de viaje</h3>
+        <h3>Personas y mapa de viaje</h3>
         <div class="galeria">
-          <figure><img src="img/definicion/persona_1_compara_precios.png" alt="Persona 1: el que compara precios, con su meta, contexto, frustración y comportamiento."><figcaption>Fig: persona 1 — el que compara precios.</figcaption></figure>
-          <figure><img src="img/definicion/persona_2_producto_especifico.png" alt="Persona 2: el que busca un producto específico para su emprendimiento."><figcaption>Fig: persona 2 — el que busca un producto específico.</figcaption></figure>
-          <figure><img src="img/definicion/persona_3_recien_llegado.png" alt="Persona 3: el recién llegado a la ciudad, desorientado y sin referentes locales."><figcaption>Fig: persona 3 — el recién llegado a la ciudad.</figcaption></figure>
+          <figure><img src="img/definicion/persona_1_compara_precios.webp" alt="Persona 1: el que compara precios, con su meta, contexto, frustración y comportamiento."><figcaption>Fig: persona 1 — el que compara precios.</figcaption></figure>
+          <figure><img src="img/definicion/persona_2_producto_especifico.webp" alt="Persona 2: el que busca un producto específico para su emprendimiento."><figcaption>Fig: persona 2 — el que busca un producto específico.</figcaption></figure>
+          <figure><img src="img/definicion/persona_3_recien_llegado.webp" alt="Persona 3: el recién llegado a la ciudad, desorientado y sin referentes locales."><figcaption>Fig: persona 3 — el recién llegado a la ciudad.</figcaption></figure>
         </div>
         <figure>
-          <img src="img/definicion/mapa_viaje.png" alt="Mapa de viaje de Heber antes, durante y después de buscar un lugar para cenar en Encarnación.">
+          <img src="img/definicion/mapa_viaje.webp" alt="Mapa de viaje de Heber antes, durante y después de buscar un lugar para cenar en Encarnación.">
           <figcaption>Fig: mapa de viaje para la tarea «Encontrar un buen lugar para ir a cenar en Encarnación». El punto de fricción del recorrido ocurre en la etapa «Durante».</figcaption>
         </figure>
 
@@ -176,7 +195,7 @@
         </div>
 
         <h3>Trazabilidad: del hallazgo al requisito</h3>
-        <div class="tabla-scroll">
+        <div class="tabla-scroll" tabindex="0" role="region" aria-label="Tabla: Cada decisión se apoya en un dato concreto de la investigación">
           <table>
             <caption>Cada decisión se apoya en un dato concreto de la investigación.</caption>
             <thead><tr><th scope="col">Hallazgo</th><th scope="col">Decisión / requisito</th></tr></thead>
@@ -197,7 +216,7 @@
 
     <section class="seccion" id="ideacion">
       <div class="contenedor">
-        <p class="etiqueta">3 · Idear</p>
+        <p class="etiqueta">Sección 4 · Idear</p>
         <h2>Ideación</h2>
         <p class="intro">A partir de la pregunta «¿Cómo podríamos tener toda la información organizada y actualizada sobre los lugares y comercios?», el equipo generó alternativas, priorizó tres y las llevó a Crazy 8s.</p>
 
@@ -210,7 +229,7 @@
           <li>Los usuarios pueden contactar con los comercios.</li>
         </ul>
         <h3>Ideas priorizadas</h3>
-        <div class="tabla-scroll">
+        <div class="tabla-scroll" tabindex="0" role="region" aria-label="Tabla: De la lluvia de ideas se seleccionaron tres ideas según la historia de usuario o el requisito que atendían">
           <table>
             <caption>De la lluvia de ideas se seleccionaron tres ideas según la historia de usuario o el requisito que atendían.</caption>
             <thead><tr><th scope="col">Idea priorizada</th><th scope="col">Historia o requisito que atiende</th><th scope="col">Por qué la eligieron</th></tr></thead>
@@ -225,10 +244,10 @@
         <h3>Paso 2 y 3 · Crazy 8s y curación</h3>
         <p>Cada integrante realizó su propia hoja de ocho variantes en ocho minutos. De las hojas se tomaron dos recuadros para curarlos con los seis principios de diseño.</p>
         <div class="galeria">
-          <figure><img src="img/crazy8/crazy8_heber.png" alt="Hoja de Crazy 8s de Heber Aranda con ocho variantes de pantalla."><figcaption>Fig: hoja de Crazy 8s de Heber Aranda.</figcaption></figure>
-          <figure><img src="img/crazy8/crazy8_matias.png" alt="Hoja de Crazy 8s de Matías Mareco con ocho variantes de pantalla."><figcaption>Fig: hoja de Crazy 8s de Matías Mareco.</figcaption></figure>
+          <figure><img src="img/crazy8/crazy8_heber.webp" alt="Hoja de Crazy 8s de Heber Aranda con ocho variantes de pantalla."><figcaption>Fig: hoja de Crazy 8s de Heber Aranda.</figcaption></figure>
+          <figure><img src="img/crazy8/crazy8_matias.webp" alt="Hoja de Crazy 8s de Matías Mareco con ocho variantes de pantalla."><figcaption>Fig: hoja de Crazy 8s de Matías Mareco.</figcaption></figure>
         </div>
-        <div class="tabla-scroll">
+        <div class="tabla-scroll" tabindex="0" role="region" aria-label="Tabla: Curación de los bocetos seleccionados con los seis principios de diseño">
           <table>
             <caption>Curación de los bocetos seleccionados con los seis principios de diseño.</caption>
             <thead><tr><th scope="col">Principio</th><th scope="col">Sección «Explorar»</th><th scope="col">Sección «Inicio»</th></tr></thead>
@@ -250,61 +269,63 @@
 
     <section class="seccion seccion-clara" id="prototipo">
       <div class="contenedor">
-        <p class="etiqueta">4 · Prototipar</p>
+        <p class="etiqueta">Sección 5 · Prototipar</p>
         <h2>Evolución del prototipo</h2>
-        <p class="intro">Papel → wireframes → alta fidelidad. El prototipo en papel mostró dos pantallas: «Inicio», con recomendaciones y rankings, y «Explorar», con mapa y categorías; el botón «Explorar» llevaba a la segunda pantalla.</p>
+        <p class="intro">Empezamos con dos pantallas sueltas (Inicio y Explorar) y en la vuelta siguiente dibujamos en papel el flujo completo de las tareas: buscar por necesidad, ver la ficha y calificar, buscar por nombre y dar de alta un sitio. Desde ahí, cada etapa se definió por lo que aprendimos en la anterior.</p>
 
         <h3>Etapa 1 · Prototipo en papel</h3>
         <div class="galeria galeria-cuatro">
-          <figure><img src="img/papel/papel_1.png" alt="Boceto en papel 1 del prototipo con las pantallas Inicio y Explorar."><figcaption>Fig: boceto en papel 1.</figcaption></figure>
-          <figure><img src="img/papel/papel_2.png" alt="Boceto en papel 2 del prototipo con las pantallas Inicio y Explorar."><figcaption>Fig: boceto en papel 2.</figcaption></figure>
-          <figure><img src="img/papel/papel_3.png" alt="Boceto en papel 3 del prototipo con las pantallas Inicio y Explorar."><figcaption>Fig: boceto en papel 3.</figcaption></figure>
-          <figure><img src="img/papel/papel_4.png" alt="Boceto en papel 4 del prototipo con las pantallas Inicio y Explorar."><figcaption>Fig: boceto en papel 4.</figcaption></figure>
+          <figure><img src="img/papel/papel_1.webp" alt="Boceto en papel de la búsqueda por necesidad: «quiero un lugar para…», con filtros y lista de resultados."><figcaption>Fig: boceto 1 — búsqueda por necesidad.</figcaption></figure>
+          <figure><img src="img/papel/papel_2.webp" alt="Boceto en papel de la ficha del lugar con productos, calificación, reseñas y botón para añadir sitio."><figcaption>Fig: boceto 2 — ficha y calificación.</figcaption></figure>
+          <figure><img src="img/papel/papel_3.webp" alt="Boceto en papel de la búsqueda por nombre del lugar, con precio estimado en el resultado."><figcaption>Fig: boceto 3 — búsqueda por nombre.</figcaption></figure>
+          <figure><img src="img/papel/papel_4.webp" alt="Boceto en papel del alta de un sitio: datos, fotos y confirmación de dueño."><figcaption>Fig: boceto 4 — alta de un sitio.</figcaption></figure>
         </div>
+
         <h3>Etapa 2 · Wireframes</h3>
         <div class="galeria">
-          <figure><img src="img/wireframes/wf_buscardor_simple.png" alt="Wireframe del buscador simple de lugares."><figcaption>Fig: buscador simple de lugares.</figcaption></figure>
-          <figure><img src="img/wireframes/wf_lugares_recientes.png" alt="Wireframe de lugares y búsquedas recientes."><figcaption>Fig: lugares y búsquedas recientes.</figcaption></figure>
-          <figure><img src="img/wireframes/wf_buscar_palabra_clave.png" alt="Wireframe de búsqueda por palabra clave."><figcaption>Fig: búsqueda por palabra clave.</figcaption></figure>
-          <figure><img src="img/wireframes/wf_detalle_gomeria_aranda.png" alt="Wireframe de la ficha de Gomería Aranda."><figcaption>Fig: ficha de Gomería Aranda con contenido realista.</figcaption></figure>
-          <figure><img src="img/wireframes/wf_fruteria_info.png" alt="Wireframe de información de Frutería A."><figcaption>Fig: información de Frutería A.</figcaption></figure>
-          <figure><img src="img/wireframes/wf_escribir_resena.png" alt="Wireframe del formulario para escribir una reseña."><figcaption>Fig: escribir reseña.</figcaption></figure>
+          <figure><img src="img/wireframes/wf_buscardor_simple.webp" alt="Wireframe del buscador simple de lugares."><figcaption>Fig: buscador simple de lugares.</figcaption></figure>
+          <figure><img src="img/wireframes/wf_lugares_recientes.webp" alt="Wireframe de lugares y búsquedas recientes."><figcaption>Fig: lugares y búsquedas recientes.</figcaption></figure>
+          <figure><img src="img/wireframes/wf_buscar_palabra_clave.webp" alt="Wireframe de búsqueda por palabra clave."><figcaption>Fig: búsqueda por palabra clave.</figcaption></figure>
+          <figure><img src="img/wireframes/wf_detalle_gomeria_aranda.webp" alt="Wireframe de la ficha de Gomería Aranda."><figcaption>Fig: ficha de Gomería Aranda con contenido realista.</figcaption></figure>
+          <figure><img src="img/wireframes/wf_fruteria_info.webp" alt="Wireframe de información de Frutería A."><figcaption>Fig: información de Frutería A.</figcaption></figure>
+          <figure><img src="img/wireframes/wf_escribir_resena.webp" alt="Wireframe del formulario para escribir una reseña."><figcaption>Fig: escribir reseña.</figcaption></figure>
         </div>
 
         <h3>Etapa 3 · Alta fidelidad</h3>
         <div class="galeria">
-          <figure><img src="img/alta_fidelidad/alta_01_inicio.png" alt="Pantalla de Inicio en alta fidelidad con recomendaciones de lugares."><figcaption>Fig: Inicio.</figcaption></figure>
-          <figure><img src="img/alta_fidelidad/alta_02_explorar.png" alt="Pantalla de Explorar en alta fidelidad con búsquedas recientes."><figcaption>Fig: Explorar y búsquedas recientes.</figcaption></figure>
-          <figure><img src="img/alta_fidelidad/alta_03_resultados.png" alt="Pantalla de resultados por producto o servicio en alta fidelidad."><figcaption>Fig: resultados por producto o servicio.</figcaption></figure>
-          <figure><img src="img/alta_fidelidad/alta_05_ficha.png" alt="Ficha del lugar en alta fidelidad con precio, horario y contacto."><figcaption>Fig: ficha del lugar.</figcaption></figure>
-          <figure><img src="img/alta_fidelidad/alta_07_escribir_resena.png" alt="Formulario de reseña en alta fidelidad."><figcaption>Fig: escribir reseña.</figcaption></figure>
-          <figure><img src="img/alta_fidelidad/alta_11_anadir_datos.png" alt="Primer paso del alta de sitio en alta fidelidad."><figcaption>Fig: añadir sitio — datos.</figcaption></figure>
+          <figure><img src="img/alta_fidelidad/alta_01_inicio.webp" alt="Pantalla de Inicio en alta fidelidad con recomendaciones de lugares."><figcaption>Fig: Inicio.</figcaption></figure>
+          <figure><img src="img/alta_fidelidad/alta_02_explorar.webp" alt="Pantalla de Explorar en alta fidelidad con búsquedas recientes."><figcaption>Fig: Explorar y búsquedas recientes.</figcaption></figure>
+          <figure><img src="img/alta_fidelidad/alta_03_resultados.webp" alt="Pantalla de resultados por producto o servicio en alta fidelidad."><figcaption>Fig: resultados por producto o servicio.</figcaption></figure>
+          <figure><img src="img/alta_fidelidad/alta_05_ficha.webp" alt="Ficha del lugar en alta fidelidad con precio, horario y contacto."><figcaption>Fig: ficha del lugar.</figcaption></figure>
+          <figure><img src="img/alta_fidelidad/alta_07_escribir_resena.webp" alt="Formulario de reseña en alta fidelidad."><figcaption>Fig: escribir reseña.</figcaption></figure>
+          <figure><img src="img/alta_fidelidad/alta_11_anadir_datos.webp" alt="Primer paso del alta de sitio en alta fidelidad."><figcaption>Fig: añadir sitio — datos.</figcaption></figure>
         </div>
 
-        <h3>Tarea por tarea: qué cambió y por qué</h3>
-        <div class="rejilla">
-          <article class="tarjeta">
-            <h4>1. Encontrar un lugar con precio y horario</h4>
-            <p><strong>Papel → wireframe:</strong> las dos pantallas del boceto se digitalizaron en Inicio y Explorar, con búsquedas recientes y resultados por producto o servicio. El cambio responde a la necesidad de comparar opciones sin depender del primer resultado.</p>
-            <p><strong>Wireframe → alta fidelidad:</strong> se aplicó la paleta Azul océano, se agregaron imágenes y contenido realista y se completó la ficha con precio, horario, ubicación y contacto.</p>
-          </article>
-          <article class="tarjeta">
-            <h4>2. Comparar opciones y elegir</h4>
-            <p><strong>Papel → wireframe:</strong> la recomendación por categorías pasó a una lista de tarjetas con datos de lugares reales (Gomería Aranda, Frutería A), para poder comparar sin entrar al mapa.</p>
-            <p><strong>Wireframe → alta fidelidad:</strong> las tarjetas tomaron el estilo del sistema de diseño y los resultados muestran precio y distancia como datos principales.</p>
-          </article>
-          <article class="tarjeta">
-            <h4>3. Dejar una reseña o reportar un dato desactualizado</h4>
-            <p><strong>Papel → wireframe:</strong> se incorporó un formulario de reseña y una pantalla de publicación, y el alta de sitio pasó a tener pasos diferenciados.</p>
-            <p><strong>Wireframe → alta fidelidad:</strong> el flujo se completó con confirmación, vista previa y estado «sitio enviado a revisión», para que el usuario sepa qué pasó y cómo seguir.</p>
-          </article>
+        <h3>Etapa 4 · Demo funcional</h3>
+        <p>La alta fidelidad se veía como producto, pero no se comportaba como producto: los formularios no validaban, el botón atrás no existía y nada recordaba lo que hacía el usuario. La demo cierra ese salto y, de paso, atiende los hallazgos de la prueba con wireframes.</p>
+        <div class="tabla-scroll" tabindex="0" role="region" aria-label="Tabla: De la alta fidelidad a la demo: qué cambió y a qué hallazgo responde cada cambio">
+          <table>
+            <caption>De la alta fidelidad a la demo: qué cambió y a qué hallazgo responde cada cambio.</caption>
+            <thead><tr><th scope="col">Cambio en la demo</th><th scope="col">A qué responde</th></tr></thead>
+            <tbody>
+              <tr><td>Navegación hacia atrás real en todas las pantallas.</td><td>Registro 5 (severidad 3): «después de entrar a un resultado no se puede volver atrás».</td></tr>
+              <tr><td>Botón «Buscar» que confirma la búsqueda, además de la tecla Enter.</td><td>Registro 1 (severidad 2): «no veo un botón Buscar ni forma de confirmar lo que quiero buscar».</td></tr>
+              <tr><td>Filtros como chips seleccionables, con estado visible y texto de ayuda.</td><td>Registros 11 y 12: los filtros los provee la app y se pueden combinar.</td></tr>
+              <tr><td>El alta de sitio avisa que pasa por revisión antes de publicarse.</td><td>Registro 10 (severidad 3): «¿el sitio se añade automáticamente o pasa por un proceso de verificación?».</td></tr>
+              <tr><td>Campo de redes sociales en el alta de sitio.</td><td>Registro 9 (severidad 3): faltaba dónde cargar redes sociales.</td></tr>
+              <tr><td>Ficha con los datos clave arriba y el resto en pestañas (Info, Productos, Ofertas, Reseñas).</td><td>Registros 3 y 8: pantalla poco descriptiva y exceso de información.</td></tr>
+              <tr><td>«Más cercano» en lugar de «la mejor lejanía».</td><td>Registro 7 (severidad 1): la etiqueta sonaba antinatural.</td></tr>
+              <tr><td>Estado que persiste: guardados, visitas, reseñas y sitios quedan en el dispositivo.</td><td>Requisito no funcional: historial de lugares consultados.</td></tr>
+            </tbody>
+          </table>
         </div>
+        <p class="nota-corta">La demo también suma lo que un prototipo estático no puede mostrar: estados de carga simulados, validaciones con mensajes que dicen cómo seguir, resultados sin coincidencias con una salida clara, horarios calculados con la hora real del dispositivo y 15 comercios de ejemplo con precios en guaraníes. El recorrido completo está en la sección 7.</p>
 
         <h3>Sistema de diseño</h3>
         <div class="rejilla">
           <article class="tarjeta">
             <h4>Paleta del prototipo</h4>
-            <figure><img src="img/alta_fidelidad/paleta_propuesta_d.png" alt="Propuesta de paleta Azul océano con tonos claros, medios y oscuros."><figcaption>Fig: propuesta D — Azul océano, paleta reducida.</figcaption></figure>
+            <figure><img src="img/alta_fidelidad/paleta_propuesta_d.webp" alt="Propuesta de paleta Azul océano con tonos claros, medios y oscuros."><figcaption>Fig: propuesta D — Azul océano, paleta reducida.</figcaption></figure>
             <div class="muestras">
               <span class="muestra muestra-claro"><code>#CAF0F8</code></span>
               <span class="muestra muestra-primario"><code>#0077B6</code></span>
@@ -314,8 +335,8 @@
           </article>
           <article class="tarjeta">
             <h4>Tipografía y componentes</h4>
-            <p><strong>Títulos:</strong> Playfair Display.<br><strong>Cuerpo:</strong> Inter / sans del sistema.</p>
-            <p>Botones, tarjetas de comercio, filtros, ícono de búsqueda y estados de carga, confirmación y error.</p>
+            <p><strong>Títulos:</strong> Inter, peso 700–800, como en el prototipo; el relato del portafolio usa Playfair Display.<br><strong>Cuerpo:</strong> Inter / sans del sistema.</p>
+            <p>Botones, tarjetas de comercio, chips de filtros, buscador, pestañas de la ficha, estrellas de calificación y estados de carga, confirmación y error.</p>
           </article>
         </div>
       </div>
@@ -323,22 +344,58 @@
 
     <section class="seccion" id="evaluacion">
       <div class="contenedor">
-        <p class="etiqueta">5 · Evaluar</p>
-        <h2>Evaluaciones y plan de prueba</h2>
+        <p class="etiqueta">Sección 6 · Evaluar</p>
+        <h2>Evaluaciones y plan de la prueba</h2>
+        <p class="intro">Evaluamos en tres capas: primero el equipo, con un recorrido cognitivo y una revisión heurística; después personas reales con los wireframes; y por último la prueba con la demo, que está en la sección 8.</p>
 
-        <h3>Evaluaciones ya realizadas</h3>
-        <p>A completar con los resultados del recorrido cognitivo y la prueba de usabilidad con wireframes. Sí se cuenta con la revisión del prototipo en papel hecha por otro equipo:</p>
-        <div class="tabla-scroll">
+        <h3>Revisión del prototipo en papel por otro equipo</h3>
+        <div class="tabla-scroll" tabindex="0" role="region" aria-label="Tabla: Dudas y puntos de fricción observados por el equipo que revisó el prototipo en papel">
           <table>
             <caption>Dudas y puntos de fricción observados por el equipo que revisó el prototipo en papel.</caption>
-            <thead><tr><th scope="col">#</th><th scope="col">Duda o punto de fricción</th></tr></thead>
+            <thead><tr><th scope="col">#</th><th scope="col">Duda o punto de fricción</th><th scope="col">Qué hicimos</th></tr></thead>
             <tbody>
-              <tr><td>1</td><td>No entiende para qué son los recuadros que están al lado de los nombres de los negocios.</td></tr>
-              <tr><td>2</td><td>No tiene una forma de listar por categorías sin ver el mapa.</td></tr>
+              <tr><td>1</td><td>No entiende para qué son los recuadros que están al lado de los nombres de los negocios.</td><td>En wireframes y alta fidelidad, las tarjetas muestran precio y distancia: datos que no necesitan explicación.</td></tr>
+              <tr><td>2</td><td>No tiene una forma de listar por categorías sin ver el mapa.</td><td>Se agregó la lista por categorías y el mapa quedó como un dato más de la ficha.</td></tr>
             </tbody>
           </table>
         </div>
-        <div class="tabla-scroll">
+
+        <h3>Recorrido cognitivo del prototipo en papel</h3>
+        <p>El equipo caminó las tareas principales preguntándose, en cada paso: ¿la persona va a saber qué hacer? ¿va a ver el control? ¿va a entender lo que pasa después de tocarlo?</p>
+        <div class="tabla-scroll" tabindex="0" role="region" aria-label="Tabla: Recorrido cognitivo sobre los bocetos en papel, tarea por tarea">
+          <table>
+            <caption>Recorrido cognitivo sobre los bocetos en papel, tarea por tarea.</caption>
+            <thead><tr><th scope="col">Paso de la tarea</th><th scope="col">Pregunta</th><th scope="col">Hallazgo</th><th scope="col">Qué cambió</th></tr></thead>
+            <tbody>
+              <tr><td>Decidir qué buscar</td><td>¿Sabe qué hacer al llegar?</td><td>El campo «quiero un lugar para…» invita a escribir, pero los recuadros junto a los nombres no comunican su propósito.</td><td>Las tarjetas pasaron a mostrar precio y distancia.</td></tr>
+              <tr><td>Ver los resultados</td><td>¿Entiende el efecto de su acción?</td><td>Pasar del texto a los resultados era claro; listar por categorías sin pasar por el mapa, no.</td><td>Se sumó la lista por categorías en la etapa de wireframes.</td></tr>
+              <tr><td>Calificar el lugar</td><td>¿Ve cómo confirmar lo que hizo?</td><td>La flecha «→» para publicar la reseña no se entendía como acción.</td><td>Se reemplazó por un botón con texto: «Publicar».</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Revisión heurística de los wireframes</h3>
+        <p>Con las pantallas digitalizadas, revisamos cada una contra las heurísticas de Nielsen y unificamos los hallazgos con los registros de la prueba con usuarios.</p>
+        <div class="tabla-scroll" tabindex="0" role="region" aria-label="Tabla: Revisión heurística hecha por el equipo sobre los wireframes">
+          <table>
+            <caption>Revisión heurística hecha por el equipo sobre los wireframes.</caption>
+            <thead><tr><th scope="col">Heurística</th><th scope="col">Hallazgo</th><th scope="col">Se unifica con</th></tr></thead>
+            <tbody>
+              <tr><td>Visibilidad del estado del sistema</td><td>No había forma de confirmar la búsqueda ni de saber que el sistema estaba procesando.</td><td>Registros 1 y 2</td></tr>
+              <tr><td>Correspondencia con el mundo real</td><td>«La mejor lejanía» no es algo que alguien diría hablando.</td><td>Registro 7</td></tr>
+              <tr><td>Control y libertad del usuario</td><td>Desde un resultado o desde la ficha no se podía volver atrás.</td><td>Registros 5 y 6</td></tr>
+              <tr><td>Consistencia y estándares</td><td>La acción principal de la reseña se representaba con una flecha, sin texto.</td><td>Registro 2</td></tr>
+              <tr><td>Prevención de errores</td><td>El alta de sitio no avisaba que los datos pasarían por verificación.</td><td>Registro 10</td></tr>
+              <tr><td>Reconocer antes que recordar</td><td>Los filtros no estaban a la vista y no se sabía si se podían combinar.</td><td>Registros 11 y 12</td></tr>
+              <tr><td>Diseño minimalista</td><td>La ficha mostraba toda la información de una vez.</td><td>Registros 3, 4 y 8</td></tr>
+              <tr><td>Ayuda a reconocer y recuperarse de errores</td><td>No existía un flujo visible para avisar que un dato estaba desactualizado; la idea estaba en los requisitos pero no en pantalla.</td><td>Nuevo: se resolvió en la demo con el aviso desde la ficha.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Prueba de usabilidad con wireframes</h3>
+        <p>Con los wireframes navegables hicimos la prueba con personas: las mismas tareas para todos, y un registro de dudas y fricciones, una por fila. La tabla mantiene los registros tal como los levantamos entonces.</p>
+        <div class="tabla-scroll" tabindex="0" role="region" aria-label="Tabla: Problemas de la evaluación del prototipo en wireframes">
           <table>
             <caption>Problemas de la evaluación del prototipo en wireframes.</caption>
             <thead><tr><th scope="col">Problema</th><th scope="col">Evidencia</th><th scope="col">Severidad</th><th scope="col">Cambio</th></tr></thead>
@@ -358,28 +415,170 @@
             </tbody>
           </table>
         </div>
+        <p class="nota-corta">Los problemas de severidad 3 se atendieron primero en la alta fidelidad y quedaron verificados en la demo (ver la tabla de la sección 5). El registro 6 se descartó con su justificación original —no había cambio de pantalla al obtener los resultados— y el registro 4 también, porque el alta de sitio necesita toda la información posible.</p>
 
         <div class="bloque-oscuro">
-          <p class="etiqueta etiqueta-clara">Plan de la prueba con la demo · Entrega final</p>
+          <p class="etiqueta etiqueta-clara">Plan de la prueba con la demo</p>
           <h3>Objetivo</h3>
           <p>Verificar si una persona del perfil logra encontrar, comparar y elegir un comercio en la demo sin asistencia, y si confía en la información mostrada.</p>
           <div class="rejilla rejilla-oscura">
-            <article><h4>Participantes</h4><p>Al menos 5 jóvenes que vivan o visiten Encarnación con frecuencia. Se excluyen compañeros del curso y personas que participaron en pruebas anteriores. Sin nombres en el portafolio.</p></article>
-            <article><h4>Reclutamiento</h4><p>A completar: contactos personales, grupos de estudiantes de la UNI y difusión en redes.</p></article>
-            <article><h4>Protocolo</h4><p>Pensamiento en voz alta, un facilitador y un observador, consentimiento informado y grabación solo con autorización.</p></article>
-            <article><h4>Métricas</h4><p>Por tarea: completitud, tiempo, errores y SEQ (1–7). Al final: SUS.</p></article>
+            <article><h4>Participantes</h4><p>Al menos 5 personas que vivan, estudien, trabajen o visiten Encarnación con frecuencia. Quedan fuera compañeros de la materia y quienes ya participaron de pruebas anteriores. Sin nombres: cada uno entra con un código (P1, P2…).</p></article>
+            <article><h4>Reclutamiento</h4><p>Contactos personales y difusión por WhatsApp, invitando a 8 personas para asegurar 5 respuestas. El mensaje listo para enviar está en <code>anexos/prueba-demo/mensaje-reclutamiento.txt</code>.</p></article>
+            <article><h4>Formato</h4><p>Planilla autoadministrada (<a href="prueba/index.html">prueba/</a>): consentimiento informado, filtro de perfil, las 4 tareas con cronómetro y el SUS al final. La demo se reinicia sola antes de cada sesión.</p></article>
+            <article><h4>Métricas</h4><p>Por tarea: completitud (sola / con ayuda / no completada), tiempo, SEQ (1–7) y errores observados que la demo reporta mientras se usa: validaciones disparadas, búsquedas sin resultado y vueltas atrás. Al final: SUS.</p></article>
           </div>
           <h4 class="sub">Tareas planteadas como escenarios</h4>
           <ol class="lista">
-            <li>Tenés ganas de comer algo en Encarnación pero no sabés dónde. Buscá un lugar que sirva lo que se te antoja y que tenga precio y horario claro, y decidí si irías.</li>
-            <li>Tenés dos lugares en mente y un presupuesto limitado. Encontrá la información necesaria para decidir cuál te conviene y explicá por qué.</li>
-            <li>Descubriste que el precio que figura no coincide con el real. Contá qué harías para que a otro no le pase lo mismo.</li>
+            <li>Es viernes a la noche y tenés hambre. Querés cenar algo en Encarnación, pero antes de salir querés saber cuánto vas a gastar y hasta qué hora está abierto el lugar. Buscá una opción que te convenza.</li>
+            <li>Mañana almuerzan dos personas y no querés gastar más de Gs. 100.000 en total. Compará al menos dos lugares para decidir cuál conviene y guardá el que elijas para encontrarlo mañana.</li>
+            <li>La semana pasada compraste en la Panadería Central y la atención fue muy buena. Contá tu experiencia para que otras personas sepan qué esperar, y comprobá que quedó publicada.</li>
+            <li>Ayer compraste banana en la Frutería A y te cobraron Gs. 11.000 el kilo, pero en la app figura Gs. 8.000. Hacé lo que harías para que a otra persona no le pase lo mismo.</li>
           </ol>
+          <p class="pie-oscuro">Declaración de método: es una prueba <strong>no moderada y remota</strong>, sin facilitador ni pensamiento en voz alta en vivo. Los comentarios se recogen por escrito al final de cada tarea y la demo registra el recorrido de cada persona. El protocolo completo está en <a href="anexos/prueba-demo/protocolo.md">anexos/prueba-demo/protocolo.md</a>.</p>
         </div>
       </div>
     </section>
 
+    <section class="seccion seccion-clara" id="demo">
+      <div class="contenedor">
+        <p class="etiqueta">Sección 7 · Demo</p>
+        <h2>Demo funcional</h2>
+        <p class="intro">La demo está programada en HTML, CSS y JavaScript, publicada dentro de este mismo sitio y sin backend: los datos son simulados y todo lo que hace cada usuario se guarda en su propio dispositivo.</p>
+        <div class="accesos">
+          <a class="boton-portada" href="demo/">Abrir la demo</a>
+          <a class="boton-portada boton-portada--borde" href="prueba/index.html">Ver la planilla de la prueba</a>
+        </div>
+
+        <h3>Qué se puede hacer de punta a punta</h3>
+        <ol class="lista">
+          <li><strong>Buscar y decidir:</strong> buscar por producto, servicio o nombre; ordenar por cercanía o precio; filtrar por abierto ahora, descuentos, reintegros o distancia; entrar a la ficha y volver.</li>
+          <li><strong>Comparar y guardar:</strong> ver el precio de referencia, el horario del día y las reseñas en la ficha; guardar lugares para después.</li>
+          <li><strong>Registrar una visita y dejar una reseña:</strong> marcar «Ya fui», escribir la reseña con calificación, publicarla y verla en la ficha y en Mis reseñas.</li>
+          <li><strong>Avisar de un dato desactualizado:</strong> reportar precio, horario o contacto desde la ficha y ver el aviso en revisión.</li>
+          <li><strong>Añadir un sitio:</strong> dar de alta un comercio en tres pasos con validaciones, revisar los datos y enviarlo; queda en Mis sitios con su estado de revisión.</li>
+          <li><strong>Administrar el perfil:</strong> guardados, visitas, reseñas, sitios, notificaciones, privacidad (con opción de borrar los datos) y ayuda.</li>
+        </ol>
+
+        <h3>Recorrido por tarea</h3>
+        <p class="nota-corta">Un video corto por tarea, grabados sobre la demo tal como se probó. Cada uno dura menos de un minuto; si tu navegador no reproduce WebM, debajo están las capturas del mismo recorrido.</p>
+        <div class="videos">
+          <figure><video controls preload="metadata" src="img/demo/video-t1.webm"></video><figcaption>Tarea 1 · buscar dónde cenar, con precio y horario.</figcaption></figure>
+          <figure><video controls preload="metadata" src="img/demo/video-t2.webm"></video><figcaption>Tarea 2 · comparar dos lugares y guardar el elegido.</figcaption></figure>
+          <figure><video controls preload="metadata" src="img/demo/video-t3.webm"></video><figcaption>Tarea 3 · dejar una reseña y verla publicada.</figcaption></figure>
+          <figure><video controls preload="metadata" src="img/demo/video-t4.webm"></video><figcaption>Tarea 4 · avisar de un precio desactualizado.</figcaption></figure>
+          <figure><video controls preload="metadata" src="img/demo/video-t5.webm"></video><figcaption>Tarea 5 · añadir un sitio: datos, contacto, revisión y envío.</figcaption></figure>
+        </div>
+        <p class="nota-corta">La tarea 5 (añadir un sitio) se suma como recorrido adicional: es una tarea completa del producto, pero no formó parte de la prueba con usuarios por una cuestión de tiempo. Se llega desde Buscar («¿No encontrás el sitio que buscás?»), desde Perfil → Mis sitios o desde un resultado sin coincidencias.</p>
+        <div class="galeria">
+          <figure><img src="img/demo/cap-01-inicio.webp" alt="Pantalla de inicio de la demo con el buscador, las cuatro categorías y lugares recomendados."><figcaption>Fig: inicio de la demo.</figcaption></figure>
+          <figure><img src="img/demo/cap-02-resultados.webp" alt="Resultados de búsqueda con chips de filtro y tarjetas que muestran distancia y precio de referencia."><figcaption>Fig: resultados con filtros y orden.</figcaption></figure>
+          <figure><img src="img/demo/cap-03-ficha.webp" alt="Ficha del lugar con precio de referencia, estado abierto o cerrado, acciones rápidas y el acceso para avisar de un dato desactualizado."><figcaption>Fig: ficha con los datos clave.</figcaption></figure>
+          <figure><img src="img/demo/cap-04-productos.webp" alt="Pestaña de productos con la lista de precios en guaraníes."><figcaption>Fig: productos y precios.</figcaption></figure>
+          <figure><img src="img/demo/cap-05-resena.webp" alt="Confirmación de reseña publicada con el resumen de la calificación y el texto."><figcaption>Fig: reseña publicada.</figcaption></figure>
+          <figure><img src="img/demo/cap-06-alta.webp" alt="Revisión de datos antes de añadir un sitio, con el aviso de que pasa por revisión."><figcaption>Fig: alta de sitio — revisión.</figcaption></figure>
+          <figure><img src="img/demo/cap-07-alta-datos.webp" alt="Primer paso del alta de sitio con nombre, categoría, qué ofrece y rango de precios."><figcaption>Fig: alta de sitio — datos.</figcaption></figure>
+          <figure><img src="img/demo/cap-08-alta-enviado.webp" alt="Pantalla de sitio enviado a revisión, con los tres pasos que siguen y el botón para ver la vista previa."><figcaption>Fig: alta de sitio — enviado a revisión.</figcaption></figure>
+          <figure><img src="img/demo/cap-09-alta-previa.webp" alt="Vista previa del sitio nuevo con el aviso de que todavía no está publicado."><figcaption>Fig: alta de sitio — vista previa.</figcaption></figure>
+        </div>
+
+        <h3>Cómo está hecha</h3>
+        <div class="rejilla">
+          <article class="tarjeta">
+            <h4>Técnica</h4>
+            <p>Sitio estático sin dependencias: una sola página con enrutado por hash, estado en <code>localStorage</code> y una latencia simulada para mostrar estados de carga. Sin backend, sin claves de API y sin llamadas a servicios externos.</p>
+          </article>
+          <article class="tarjeta">
+            <h4>Contenido</h4>
+            <p>15 comercios de ejemplo de Encarnación con precios en guaraníes, horarios, ofertas y reseñas. Los horarios se calculan con la hora real del dispositivo. Los créditos de las fotos están en <a href="demo/img/CREDITOS.md">demo/img/CREDITOS.md</a>.</p>
+          </article>
+          <article class="tarjeta">
+            <h4>Accesibilidad</h4>
+            <p>Títulos en orden, etiquetas en todos los campos, anuncios por <code>aria-live</code>, foco gestionado al cambiar de pantalla, objetivos táctiles de 44 px, contraste AA y respeto por <code>prefers-reduced-motion</code>. Revisada con el analizador axe: sin violaciones.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="prueba">
+      <div class="contenedor">
+        <p class="etiqueta">Sección 8 · Probar</p>
+        <h2>Prueba de usabilidad con la demo</h2>
+        <p class="intro">Cada participante abre la planilla desde su dispositivo, acepta el consentimiento, hace las 4 tareas con la demo embebida y el cronómetro corriendo, y cierra con el cuestionario SUS. Al terminar, la planilla genera el resultado en JSON y el equipo lo guarda en <code>anexos/prueba-demo/respuestas/</code>.</p>
+        <div class="rejilla">
+          <article class="tarjeta"><h3>Quiénes</h3><p>Al menos 5 personas que vivan, estudien, trabajen o visiten Encarnación. Quedan fuera compañeros de la materia y quienes ya probaron el papel o los wireframes. Sin nombres ni datos personales: cada uno entra con un código (P1, P2…).</p></article>
+          <article class="tarjeta"><h3>Cómo</h3><p>Planilla autoadministrada con consentimiento, filtro de perfil, las 4 tareas y el SUS. La demo se reinicia sola antes de cada sesión, así que todos empiezan del mismo estado.</p></article>
+          <article class="tarjeta"><h3>Qué registramos</h3><p>Por tarea: completitud, tiempo, SEQ (1–7) y los errores que la demo reporta mientras se usa (validaciones disparadas, búsquedas sin resultado, vueltas atrás). Al final: SUS y comentarios abiertos.</p></article>
+        </div>
+        <p class="nota-corta">Desviación de método declarada: sin facilitador ni pensamiento en voz alta en vivo. Lo compensamos con la instrumentación de la demo y con los comentarios escritos al cierre de cada tarea.</p>
+
+        <h3>Resultados</h3>
+        <!-- RESULTADOS:INICIO (generado por herramientas/analizar.py; no editar a mano) -->
+<p class="nota-corta">Resultados de <strong>5 participantes</strong> registrados con la planilla autoadministrada (<a href="prueba/index.html">prueba/</a>). Cada uno hizo las 4 tareas desde su propio dispositivo, con la demo embebida en la planilla y su cronómetro.</p>
+<h3>Quiénes participaron</h3>
+<div class="tabla-scroll" tabindex="0" role="region" aria-label="Tabla: Sin nombres ni datos personales, solo el perfil y el código de cada participante"><table><caption>Sin nombres ni datos personales: solo el perfil y el código de cada participante.</caption><thead><tr><th scope="col">Código</th><th scope="col">Edad</th><th scope="col">Perfil</th><th scope="col">Dispositivo</th><th scope="col">Experiencia previa</th><th scope="col">SUS</th></tr></thead><tbody><tr><td>P1</td><td>21 a 24 años</td><td>estudia o trabaja en Encarnación; busca info a veces</td><td>celular</td><td>Apps previas: Google Maps, Instagram</td><td><strong>87.5</strong></td></tr><tr><td>P2</td><td>25 a 34 años</td><td>se mudó hace poco; busca info casi siempre</td><td>celular</td><td>Apps previas: Google Maps, TripAdvisor u otras guías, TikTok</td><td><strong>77.5</strong></td></tr><tr><td>P3</td><td>35 a 44 años</td><td>vive en Encarnación; busca info casi siempre</td><td>computadora</td><td>Apps previas: Facebook, Google Maps</td><td><strong>72.5</strong></td></tr><tr><td>P4</td><td>25 a 34 años</td><td>visita seguido; busca info a veces</td><td>celular</td><td>Apps previas: Google Maps</td><td><strong>67.5</strong></td></tr><tr><td>P5</td><td>21 a 24 años</td><td>estudia o trabaja en Encarnación; busca info casi siempre</td><td>celular</td><td>Apps previas: Google Maps, Instagram</td><td><strong>90.0</strong></td></tr></tbody></table></div>
+<h3>Resultados por tarea</h3>
+<div class="tabla-scroll" tabindex="0" role="region" aria-label="Tabla: Las mismas 4 tareas para todos, el tiempo es la mediana de las tareas completadas"><table><caption>Las mismas 4 tareas para todos. El tiempo es la mediana de las tareas completadas.</caption><thead><tr><th scope="col">Tarea</th><th scope="col">Éxito autónomo</th><th scope="col">Con ayuda</th><th scope="col">No completada</th><th scope="col">Tiempo (mediana)</th><th scope="col">SEQ medio</th><th scope="col">Errores observados</th></tr></thead><tbody><tr><td>1 · Cenar algo esta noche</td><td><strong>100.0%</strong> (5/5)</td><td>0</td><td>0</td><td>1:02 min</td><td>5.6</td><td>0.2</td></tr><tr><td>2 · Elegir un almuerzo con presupuesto</td><td><strong>80.0%</strong> (4/5)</td><td>1</td><td>0</td><td>1:29 min</td><td>5.0</td><td>0.4</td></tr><tr><td>3 · Contar una experiencia</td><td><strong>80.0%</strong> (4/5)</td><td>1</td><td>0</td><td>1:11 min</td><td>5.0</td><td>0.6</td></tr><tr><td>4 · Avisar de un precio desactualizado</td><td><strong>80.0%</strong> (4/5)</td><td>0</td><td>1</td><td>1:02 min</td><td>5.0</td><td>0.0</td></tr></tbody></table></div>
+<ul class="barras"><li><span class="barra-rotulo">Cenar algo esta noche</span><span class="barra-pista" role="img" aria-label="Éxito autónomo 100.0 por ciento"><span class="barra-valor" style="width:100.0%"></span></span><span class="barra-numero">100.0%</span><span class="barra-pista barra-pista--seq" role="img" aria-label="SEQ medio 5.6 de 7"><span class="barra-valor barra-valor--seq" style="width:80%"></span></span><span class="barra-numero">5.6/7</span></li><li><span class="barra-rotulo">Elegir un almuerzo con presupuesto</span><span class="barra-pista" role="img" aria-label="Éxito autónomo 80.0 por ciento"><span class="barra-valor" style="width:80.0%"></span></span><span class="barra-numero">80.0%</span><span class="barra-pista barra-pista--seq" role="img" aria-label="SEQ medio 5.0 de 7"><span class="barra-valor barra-valor--seq" style="width:71%"></span></span><span class="barra-numero">5.0/7</span></li><li><span class="barra-rotulo">Contar una experiencia</span><span class="barra-pista" role="img" aria-label="Éxito autónomo 80.0 por ciento"><span class="barra-valor" style="width:80.0%"></span></span><span class="barra-numero">80.0%</span><span class="barra-pista barra-pista--seq" role="img" aria-label="SEQ medio 5.0 de 7"><span class="barra-valor barra-valor--seq" style="width:71%"></span></span><span class="barra-numero">5.0/7</span></li><li><span class="barra-rotulo">Avisar de un precio desactualizado</span><span class="barra-pista" role="img" aria-label="Éxito autónomo 80.0 por ciento"><span class="barra-valor" style="width:80.0%"></span></span><span class="barra-numero">80.0%</span><span class="barra-pista barra-pista--seq" role="img" aria-label="SEQ medio 5.0 de 7"><span class="barra-valor barra-valor--seq" style="width:71%"></span></span><span class="barra-numero">5.0/7</span></li></ul>
+<h3>Escala de usabilidad del sistema (SUS)</h3>
+<div class="datos"><div class="dato"><strong>79.0</strong><span>SUS promedio de 5 participantes · Buena (B)</span></div><div class="dato"><strong>± 9.6</strong><span>Desvío estándar entre participantes</span></div><div class="dato"><strong>67.5 – 90.0</strong><span>Rango de SUS individual (escala de 0 a 100)</span></div></div>
+<p class="nota-corta">El SUS se interpreta con la curva de Sauro y Lewis: 68 es el promedio de estudios; por encima de 80,3 se considera excelente.</p>
+<h3>Problemas unificados y cambios</h3>
+<div class="tabla-scroll" tabindex="0" role="region" aria-label="Tabla: Problemas unificados, con la evidencia, la severidad y el cambio en la demo"><table><caption>Problemas unificados a partir de las respuestas, con la severidad y el cambio decidido por el equipo.</caption><thead><tr><th scope="col">Problema</th><th scope="col">Evidencia</th><th scope="col">Severidad</th><th scope="col">Cambio en la demo</th></tr></thead><tbody><tr><td>El acceso para avisar de un dato desactualizado está al final de la ficha y no se encuentra.</td><td>1 de 5 participantes no completó la tarea (P4, con 3 vueltas atrás) y P4 dio SEQ 3. Comentarios: «No encontré dónde cambiar el precio» (P4) y «estaba al final del todo» (P5).</td><td><span class="severidad s3">3 · Mayor</span></td><td>El aviso ahora está dentro del bloque de datos clave, junto al precio de referencia, visible sin desplazar. Se mantiene también el acceso al final de la ficha, en «Sobre estos datos». <em>(corregido)</em><figure class="pareja"><div class="pareja-item"><a href="img/demo/antes-reporte.webp" target="_blank" rel="noopener"><img src="img/demo/antes-reporte.webp" alt="Antes del cambio: El acceso para avisar de un dato desactualizado está al final de la ficha y no se encuentra."></a><figcaption>Antes</figcaption></div><div class="pareja-item"><a href="img/demo/despues-reporte.webp" target="_blank" rel="noopener"><img src="img/demo/despues-reporte.webp" alt="Después del cambio: El aviso ahora está dentro del bloque de datos clave, junto al precio de referencia, visible sin desplazar. Se mantiene también el acceso al final de la ficha, en «Sobre estos datos»."></a><figcaption>Después</figcaption></div></figure></td></tr><tr><td>No queda claro que la calificación es obligatoria para publicar la reseña, y el acceso para escribirla se busca primero en Mis visitas.</td><td>3 de 5 dispararon la validación del formulario al publicar (P2, P3 y P5). P2 necesitó ayuda y marcó como difícil «encontrar al principio dónde escribir la reseña».</td><td><span class="severidad s2">2 · Menor</span></td><td>Se agregó la indicación de que la calificación es obligatoria junto a las estrellas, y cuando falta un dato el formulario lleva el foco y la vista al campo. El acceso desde la ficha y desde Mis visitas se mantiene. <em>(corregido)</em><figure class="pareja"><div class="pareja-item"><a href="img/demo/antes-resena.webp" target="_blank" rel="noopener"><img src="img/demo/antes-resena.webp" alt="Antes del cambio: No queda claro que la calificación es obligatoria para publicar la reseña, y el acceso para escribirla se busca primero en Mis visitas."></a><figcaption>Antes</figcaption></div><div class="pareja-item"><a href="img/demo/despues-resena.webp" target="_blank" rel="noopener"><img src="img/demo/despues-resena.webp" alt="Después del cambio: Se agregó la indicación de que la calificación es obligatoria junto a las estrellas, y cuando falta un dato el formulario lleva el foco y la vista al campo. El acceso desde la ficha y desde Mis visitas se mantiene."></a><figcaption>Después</figcaption></div></figure></td></tr><tr><td>Comparar precios entre dos lugares obliga a entrar y salir de las fichas.</td><td>1 de 5 participantes necesitó ayuda (P3) y el promedio fue de 1,6 vueltas atrás por participante. Comentarios de P1 y P3 sobre volver atrás para comparar precios.</td><td><span class="severidad s2">2 · Menor</span></td><td>Queda pendiente para la próxima iteración: requiere una vista de comparación lado a lado. Se prefiere no sumar otra pantalla sin probarla antes con usuarios. <em>(pendiente)</em></td></tr></tbody></table></div>
+<!-- RESULTADOS:FIN -->
+      </div>
+    </section>
+
+    <section class="seccion seccion-clara" id="reflexion">
+      <div class="contenedor">
+        <p class="etiqueta">Sección 9 · Reflexionar</p>
+        <h2>Reflexión final</h2>
+
+        <h3>Qué aprendimos</h3>
+        <ul class="lista">
+          <li><strong>La investigación terminó definiendo todo el producto.</strong> Cuando vimos que el precio era lo que más buscaba la gente y lo más difícil de encontrar, esa idea pasó a guiar cada pantalla: pusimos un rango de referencia directo en las tarjetas, lo ampliamos en la ficha y sumamos la opción para que cualquiera pueda avisar si un monto quedó desactualizado.</li>
+          <li><strong>Validar en papel antes de tirar código ahorra mucho trabajo.</strong> Tanto el recorrido cognitivo como la revisión con el otro equipo sacaron a la luz fallas que en esa etapa se arreglaban con lápiz y borrador —como la falta de filtros por categoría o botones que no se entendían bien— y que programarlas recién al final nos habría llevado días.</li>
+          <li><strong>Pasar del diseño a la demo obliga a resolver los detalles que Figma no muestra.</strong> Recién al programar nos topamos con preguntas concretas de funcionamiento: qué mostrar si alguien deja estrellas sin comentario, cómo manejar los estados de carga, qué implica exactamente marcar «Ya fui» o dónde queda un local mientras está en revisión.</li>
+          <li><strong>Las métricas hay que cerrarlas antes de salir a probar.</strong> Volver a revisar el plan que armamos para la parcial fue clave para medir siempre lo mismo (completitud, tiempos, SEQ y SUS) bajo las mismas reglas; si lo hubiéramos definido sobre la marcha, no habríamos podido comparar los resultados entre participantes.</li>
+        </ul>
+
+        <h3>Qué haríamos distinto</h3>
+        <ul class="lista">
+          <li>Arrancar con el código de la demo un poco antes. Pasar de las pantallas estáticas de Figma a una versión funcional nos dejó demasiadas decisiones técnicas y de flujo acumuladas en la última semana.</li>
+          <li>Ir probando con usuarios en cada etapa en vez de dejar todo para el final. Si bien el recorrido cognitivo y la revisión heurística nos ayudaron bastante a pulir la interfaz, en la práctica nada reemplaza ver a alguien real intentando usar la app por primera vez.</li>
+          <li>Organizar el reclutamiento de participantes desde el inicio del cronograma. Buscar gente disponible con pocos días de margen fue lo que más nos complicó los tiempos en la recta final.</li>
+        </ul>
+
+        <h3>Límites del producto</h3>
+        <ul class="lista">
+          <li><strong>Datos de ejemplo:</strong> toda la información cargada en la demo es simulada; armamos 15 comercios con precios y horarios plausibles para la zona, pero no están verificados directamente con los locales.</li>
+          <li><strong>Alcance geográfico acotado:</strong> la aplicación funciona únicamente con contenido configurado para Encarnación.</li>
+          <li><strong>Sin cuentas ni moderación activa:</strong> todavía no hay un sistema de registro o inicio de sesión, por lo que tanto el alta de sitios nuevos como los reportes de precios quedan en un estado de revisión simulado que no llega a resolverse.</li>
+          <li><strong>Cobertura de dispositivos:</strong> las validaciones se hicieron en navegadores de celular y de computadora, sin llegar a evaluar el comportamiento con lectores de pantalla u otras herramientas de asistencia.</li>
+        </ul>
+
+        <h3>Próximos pasos</h3>
+        <ul class="lista">
+          <li>Incorporar datos reales de los comercios, mostrando de forma visible quién actualizó cada información y en qué fecha (la etiqueta «actualizado por el local» ya quedó contemplada en la ficha).</li>
+          <li>Crear un panel de gestión simple para que cada comercio pueda mantener al día sus propios precios y horarios, junto con un flujo de moderación para aprobar o descartar los reportes de los usuarios.</li>
+          <li>Agregar una vista de comparación lado a lado directamente desde la lista de resultados, tomando en cuenta la dificultad que tuvieron varios participantes al comparar opciones entrando y saliendo de cada ficha.</li>
+          <li>Ejecutar pruebas de accesibilidad reales utilizando lectores de pantalla y navegación asistida.</li>
+          <li>Escalar el catálogo a otras ciudades, aprovechando que el selector inicial ya deja esa estructura preparada.</li>
+        </ul>
+
+        <h3>Cómo usamos la IA</h3>
+        <p>La IA nos ayudó a etiquetar y agrupar las menciones de las entrevistas, a programar la demo y la planilla de prueba a partir de nuestras decisiones de diseño, y a calcular las métricas de la prueba. En los tres casos verificamos el resultado: las definiciones de alcance, las pantallas, los cambios y la clasificación de los problemas fueron decisiones del equipo.</p>
+      </div>
+    </section>
+
   </main>
+
+  <footer>
+    <div class="contenedor">
+      <p><strong>Ubika</strong> · Portafolio del proyecto de Interacción Hombre-Máquina · 2026</p>
+      <p>Heber Aranda · Matías Mareco · Noelia Rotela</p>
+      <p><a href="demo/">Demo funcional</a> · <a href="prueba/index.html">Planilla de la prueba</a> · <a href="https://github.com/rgmnoelia/portafolio-hci">Repositorio en GitHub</a></p>
+    </div>
+  </footer>
 
 </body>
 </html>

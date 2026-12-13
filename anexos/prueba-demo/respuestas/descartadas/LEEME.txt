@@ -1,0 +1,4 @@
+﻿Archivo apartado del análisis: es una descarga duplicada de la sesión de P5
+(mismo inicio: 2026-12-13T18:59:34.635Z, mismas respuestas y mismo tiempo),
+descargada desde la planilla con el código P9. Se conserva como evidencia,
+pero el análisis usa respuestas/P1.json … P5.json, un archivo por participante.

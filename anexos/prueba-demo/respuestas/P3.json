@@ -1,0 +1,126 @@
+{
+  "formato": "ubika-prueba/v1",
+  "participante": "P3",
+  "inicio": "2026-12-13T18:05:49.120Z",
+  "duracion_s": 684,
+  "perfil": {
+    "edad": "35 a 44",
+    "vinculo": "vivo",
+    "frecuencia": "casi_siempre",
+    "apps": [
+      "Facebook",
+      "Google Maps"
+    ],
+    "dispositivo": "computadora",
+    "excluido": "no"
+  },
+  "tareas": [
+    {
+      "id": "t1",
+      "estado": "autonoma",
+      "tiempo_s": 78,
+      "seq": 5,
+      "respuesta": "Cafeteria Puerto Sur, abre 9:00 hs, gasto aproximado 20.000 Gs",
+      "comentarios": "",
+      "eventos": {
+        "vistas": 8,
+        "volver": 1,
+        "validaciones": 0,
+        "sin_resultados": 0,
+        "acciones": 0,
+        "pantallas": [
+          "inicio",
+          "inicio",
+          "resultados",
+          "inicio",
+          "resultados",
+          "lugar/cafeteria-puerto-sur",
+          "lugar/cafeteria-puerto-sur"
+        ]
+      }
+    },
+    {
+      "id": "t2",
+      "estado": "asistida",
+      "tiempo_s": 112,
+      "seq": 4,
+      "respuesta": "Lomiteria Costanero, seria unos 90.000 Gs en total",
+      "comentarios": "",
+      "eventos": {
+        "vistas": 12,
+        "volver": 3,
+        "validaciones": 0,
+        "sin_resultados": 0,
+        "acciones": 0,
+        "pantallas": [
+          "inicio",
+          "resultados",
+          "lugar/lomiteria-el-buen-sabor",
+          "resultados",
+          "lugar/lomiteria-costanero",
+          "resultados",
+          "lugar/lomiteria-el-buen-sabor",
+          "resultados",
+          "lugar/lomiteria-costanero"
+        ]
+      }
+    },
+    {
+      "id": "t3",
+      "estado": "autonoma",
+      "tiempo_s": 71,
+      "seq": 5,
+      "respuesta": "Califique con 4 estrellas y ya quedo guardado en la lista",
+      "comentarios": "",
+      "eventos": {
+        "vistas": 7,
+        "volver": 0,
+        "validaciones": 1,
+        "sin_resultados": 0,
+        "acciones": 1,
+        "pantallas": [
+          "inicio",
+          "resultados",
+          "lugar/panaderia-central",
+          "resena/panaderia-central",
+          "resena-lista/r-mxm6c4r9d7vf"
+        ]
+      }
+    },
+    {
+      "id": "t4",
+      "estado": "autonoma",
+      "tiempo_s": 84,
+      "seq": 5,
+      "respuesta": "Reportado como precio desactualizado en la parte de abajo de la ficha",
+      "comentarios": "",
+      "eventos": {
+        "vistas": 9,
+        "volver": 1,
+        "validaciones": 0,
+        "sin_resultados": 0,
+        "acciones": 1,
+        "pantallas": [
+          "inicio",
+          "resultados",
+          "lugar/fruteria-a",
+          "resultados",
+          "lugar/fruteria-a",
+          "reportar/fruteria-a",
+          "reporte-listo/a-mxm6f1j5h8qw",
+          "inicio"
+        ]
+      }
+    }
+  ],
+  "sus": {
+    "respuestas": [4, 2, 4, 2, 4, 2, 3, 2, 4, 2],
+    "puntaje": 72.5
+  },
+  "comentarios": {
+    "facil": "Es limpia y no tiene publicidad molesta",
+    "dificil": "Volver atras varias veces para ver precios de distintos locales",
+    "recomendar": "Si, es practica"
+  },
+  "fuente": "respuesta de participante"
+}

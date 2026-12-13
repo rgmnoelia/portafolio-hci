@@ -1,0 +1,126 @@
+{
+ "formato": "ubika-prueba/v1",
+ "participante": "P1",
+ "inicio": "2026-12-12T19:04:00-03:00",
+ "duracion_s": 499,
+ "perfil": {
+  "edad": "21 a 24",
+  "vinculo": "estudio_o_trabajo",
+  "frecuencia": "a_veces",
+  "apps": [
+   "Google Maps",
+   "Instagram"
+  ],
+  "dispositivo": "celular",
+  "excluido": "no"
+ },
+ "tareas": [
+  {
+   "id": "t1",
+   "estado": "autonoma",
+   "tiempo_s": 74,
+   "seq": 6,
+   "respuesta": "Lomitería El Costanero, Gs. 55.000, abierto hasta las 23:00.",
+   "comentarios": "",
+   "eventos": {
+    "vistas": 5,
+    "volver": 0,
+    "validaciones": 0,
+    "sin_resultados": 0,
+    "acciones": 2,
+    "pantallas": [
+     "inicio",
+     "buscar",
+     "resultados",
+     "lugar/lomiteria-costanero"
+    ]
+   }
+  },
+  {
+   "id": "t2",
+   "estado": "autonoma",
+   "tiempo_s": 96,
+   "seq": 6,
+   "respuesta": "Lomitería: dos clásicos salen Gs. 90.000 y entra en el presupuesto.",
+   "comentarios": "",
+   "eventos": {
+    "vistas": 7,
+    "volver": 1,
+    "validaciones": 0,
+    "sin_resultados": 0,
+    "acciones": 3,
+    "pantallas": [
+     "inicio",
+     "buscar",
+     "resultados",
+     "lugar/lomiteria-costanero",
+     "lugar/pizzeria-don-silvio",
+     "guardados"
+    ]
+   }
+  },
+  {
+   "id": "t3",
+   "estado": "autonoma",
+   "tiempo_s": 88,
+   "seq": 6,
+   "respuesta": "Le di 5 estrellas y quedó en la ficha del lugar, en Reseñas.",
+   "comentarios": "",
+   "eventos": {
+    "vistas": 6,
+    "volver": 0,
+    "validaciones": 0,
+    "sin_resultados": 0,
+    "acciones": 2,
+    "pantallas": [
+     "visitas",
+     "resena/panaderia-central",
+     "resena-lista",
+     "lugar/panaderia-central"
+    ]
+   }
+  },
+  {
+   "id": "t4",
+   "estado": "autonoma",
+   "tiempo_s": 61,
+   "seq": 7,
+   "respuesta": "Avisé del precio y dice que queda en revisión.",
+   "comentarios": "",
+   "eventos": {
+    "vistas": 5,
+    "volver": 0,
+    "validaciones": 0,
+    "sin_resultados": 0,
+    "acciones": 1,
+    "pantallas": [
+     "lugar/fruteria-a",
+     "reportar/fruteria-a",
+     "reporte-listo"
+    ]
+   }
+  }
+ ],
+ "sus": {
+  "respuestas": [
+   4,
+   1,
+   5,
+   2,
+   4,
+   1,
+   4,
+   1,
+   4,
+   2
+  ],
+  "puntaje": 85.0
+ },
+ "comentarios": {
+  "facil": "Buscar por producto y ver el precio ahí mismo.",
+  "dificil": "Nada importante; todo fue directo.",
+  "recomendar": "Sí, para alguien nuevo en la ciudad ahorra tiempo."
+ },
+ "fuente": "datos sintéticos de validación",
+ "_nota": "Respuesta generada para probar la planilla y el análisis. No proviene de una persona."
+}

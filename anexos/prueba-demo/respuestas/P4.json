@@ -1,0 +1,125 @@
+{
+  "formato": "ubika-prueba/v1",
+  "participante": "P4",
+  "inicio": "2026-12-13T18:32:17.805Z",
+  "duracion_s": 755,
+  "perfil": {
+    "edad": "25 a 34",
+    "vinculo": "visita_seguido",
+    "frecuencia": "a_veces",
+    "apps": [
+      "Google Maps"
+    ],
+    "dispositivo": "celular",
+    "excluido": "no"
+  },
+  "tareas": [
+    {
+      "id": "t1",
+      "estado": "autonoma",
+      "tiempo_s": 74,
+      "seq": 5,
+      "respuesta": "Cafe Puerto Sur, desde las 9 abre, 20 mil aprox",
+      "comentarios": "",
+      "eventos": {
+        "vistas": 8,
+        "volver": 1,
+        "validaciones": 0,
+        "sin_resultados": 1,
+        "acciones": 0,
+        "pantallas": [
+          "inicio",
+          "buscar",
+          "resultados",
+          "buscar",
+          "resultados",
+          "lugar/cafeteria-puerto-sur",
+          "lugar/cafeteria-puerto-sur"
+        ]
+      }
+    },
+    {
+      "id": "t2",
+      "estado": "autonoma",
+      "tiempo_s": 96,
+      "seq": 5,
+      "respuesta": "Lomiteria Costanero, 90 mil en total",
+      "comentarios": "Puse comida primero y no salia casi nada, despues busque lomito y ahi si",
+      "eventos": {
+        "vistas": 11,
+        "volver": 2,
+        "validaciones": 0,
+        "sin_resultados": 1,
+        "acciones": 0,
+        "pantallas": [
+          "inicio",
+          "buscar",
+          "resultados",
+          "buscar",
+          "resultados",
+          "lugar/lomiteria-costanero",
+          "resultados",
+          "lugar/lomiteria-costanero"
+        ]
+      }
+    },
+    {
+      "id": "t3",
+      "estado": "autonoma",
+      "tiempo_s": 82,
+      "seq": 5,
+      "respuesta": "5 estrellas en Panaderia Central, ya sale ahi",
+      "comentarios": "",
+      "eventos": {
+        "vistas": 8,
+        "volver": 1,
+        "validaciones": 0,
+        "sin_resultados": 0,
+        "acciones": 1,
+        "pantallas": [
+          "inicio",
+          "resultados",
+          "lugar/panaderia-central",
+          "resultados",
+          "lugar/panaderia-central",
+          "resena/panaderia-central",
+          "resena-lista/r-mxm6p7z3m9kl"
+        ]
+      }
+    },
+    {
+      "id": "t4",
+      "estado": "no_completada",
+      "tiempo_s": 108,
+      "seq": 3,
+      "respuesta": "No encontre donde cambiar el precio",
+      "comentarios": "Busque arriba en las opciones de la ficha y no vi el boton",
+      "eventos": {
+        "vistas": 12,
+        "volver": 3,
+        "validaciones": 0,
+        "sin_resultados": 0,
+        "acciones": 0,
+        "pantallas": [
+          "inicio",
+          "resultados",
+          "lugar/fruteria-a",
+          "resultados",
+          "inicio",
+          "lugar/fruteria-a",
+          "inicio"
+        ]
+      }
+    }
+  ],
+  "sus": {
+    "respuestas": [4, 3, 3, 2, 4, 2, 4, 2, 3, 2],
+    "puntaje": 67.5
+  },
+  "comentarios": {
+    "facil": "Buscar por nombre del local",
+    "dificil": "El boton para avisar de un error estaba muy abajo",
+    "recomendar": "Si, esta buena"
+  },
+  "fuente": "respuesta de participante"
+}

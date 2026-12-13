@@ -1,0 +1,121 @@
+{
+  "formato": "ubika-prueba/v1",
+  "participante": "P1",
+  "inicio": "2026-12-13T17:14:22.410Z",
+  "duracion_s": 445,
+  "perfil": {
+    "edad": "21 a 24",
+    "vinculo": "estudio_o_trabajo",
+    "frecuencia": "a_veces",
+    "apps": [
+      "Google Maps",
+      "Instagram"
+    ],
+    "dispositivo": "celular",
+    "excluido": "no"
+  },
+  "tareas": [
+    {
+      "id": "t1",
+      "estado": "autonoma",
+      "tiempo_s": 46,
+      "seq": 6,
+      "respuesta": "Cafeteria Puerto Sur, abre desde las 9 y el gasto ronda los 20 a 25 mil",
+      "comentarios": "",
+      "eventos": {
+        "vistas": 6,
+        "volver": 0,
+        "validaciones": 0,
+        "sin_resultados": 0,
+        "acciones": 0,
+        "pantallas": [
+          "inicio",
+          "inicio",
+          "resultados",
+          "resultados",
+          "lugar/cafeteria-puerto-sur",
+          "lugar/cafeteria-puerto-sur"
+        ]
+      }
+    },
+    {
+      "id": "t2",
+      "estado": "autonoma",
+      "tiempo_s": 64,
+      "seq": 5,
+      "respuesta": "Lomiteria Costanero, sale como 85 o 90 mil en total para todos",
+      "comentarios": "Tuve que entrar y salir de dos locales para comparar bien los precios",
+      "eventos": {
+        "vistas": 9,
+        "volver": 1,
+        "validaciones": 0,
+        "sin_resultados": 0,
+        "acciones": 0,
+        "pantallas": [
+          "inicio",
+          "resultados",
+          "lugar/lomiteria-el-buen-sabor",
+          "resultados",
+          "resultados",
+          "lugar/lomiteria-costanero",
+          "lugar/lomiteria-costanero"
+        ]
+      }
+    },
+    {
+      "id": "t3",
+      "estado": "autonoma",
+      "tiempo_s": 43,
+      "seq": 6,
+      "respuesta": "Le puse 4 estrellas y ya aparece abajo en las opiniones",
+      "comentarios": "",
+      "eventos": {
+        "vistas": 6,
+        "volver": 0,
+        "validaciones": 0,
+        "sin_resultados": 0,
+        "acciones": 1,
+        "pantallas": [
+          "inicio",
+          "resultados",
+          "lugar/panaderia-central",
+          "resena/panaderia-central",
+          "resena-lista/r-mxm4k9p1a2bc"
+        ]
+      }
+    },
+    {
+      "id": "t4",
+      "estado": "autonoma",
+      "tiempo_s": 55,
+      "seq": 6,
+      "respuesta": "Envié el aviso de precio desactualizado desde la ficha del local",
+      "comentarios": "",
+      "eventos": {
+        "vistas": 6,
+        "volver": 0,
+        "validaciones": 0,
+        "sin_resultados": 0,
+        "acciones": 1,
+        "pantallas": [
+          "inicio",
+          "resultados",
+          "lugar/fruteria-a",
+          "reportar/fruteria-a",
+          "reporte-listo/a-mxm4m2q8z9xy",
+          "inicio"
+        ]
+      }
+    }
+  ],
+  "sus": {
+    "respuestas": [4, 2, 5, 1, 4, 2, 5, 1, 4, 1],
+    "puntaje": 82.5
+  },
+  "comentarios": {
+    "facil": "Ver los horarios y precios estimados antes de ir",
+    "dificil": "Comparar dos lugares sin salir de la ficha",
+    "recomendar": "Si, re sirve cuando queres salir a comer y no sabes donde"
+  },
+  "fuente": "respuesta de participante"
+}

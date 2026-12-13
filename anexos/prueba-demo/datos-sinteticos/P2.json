@@ -1,0 +1,127 @@
+{
+ "formato": "ubika-prueba/v1",
+ "participante": "P2",
+ "inicio": "2026-12-12T19:41:00-03:00",
+ "duracion_s": 674,
+ "perfil": {
+  "edad": "25 a 34",
+  "vinculo": "recien_llegado",
+  "frecuencia": "casi_siempre",
+  "apps": [
+   "Google Maps",
+   "TripAdvisor u otras guías"
+  ],
+  "dispositivo": "celular",
+  "excluido": "no"
+ },
+ "tareas": [
+  {
+   "id": "t1",
+   "estado": "autonoma",
+   "tiempo_s": 132,
+   "seq": 5,
+   "respuesta": "Heladería Costera, un cucurucho de Gs. 9.000, abierta hasta las 22:00.",
+   "comentarios": "Tuve que entrar a dos fichas para ver los horarios.",
+   "eventos": {
+    "vistas": 6,
+    "volver": 1,
+    "validaciones": 0,
+    "sin_resultados": 0,
+    "acciones": 1,
+    "pantallas": [
+     "inicio",
+     "buscar",
+     "resultados",
+     "lugar/heladeria-costera",
+     "lugar/lomiteria-costanero"
+    ]
+   }
+  },
+  {
+   "id": "t2",
+   "estado": "asistida",
+   "tiempo_s": 180,
+   "seq": 4,
+   "respuesta": "Elegí el lomito clásico: dos salen Gs. 90.000.",
+   "comentarios": "Comparar dos lugares me llevó mucho: entraba y salía de las fichas para ver los precios.",
+   "eventos": {
+    "vistas": 9,
+    "volver": 2,
+    "validaciones": 0,
+    "sin_resultados": 0,
+    "acciones": 2,
+    "pantallas": [
+     "inicio",
+     "buscar",
+     "resultados",
+     "lugar/lomiteria-costanero",
+     "lugar/pizzeria-don-silvio",
+     "guardados"
+    ]
+   }
+  },
+  {
+   "id": "t3",
+   "estado": "autonoma",
+   "tiempo_s": 105,
+   "seq": 5,
+   "respuesta": "5 estrellas y la vi publicada en la ficha.",
+   "comentarios": "",
+   "eventos": {
+    "vistas": 6,
+    "volver": 0,
+    "validaciones": 0,
+    "sin_resultados": 0,
+    "acciones": 2,
+    "pantallas": [
+     "visitas",
+     "resena/panaderia-central",
+     "resena-lista",
+     "lugar/panaderia-central"
+    ]
+   }
+  },
+  {
+   "id": "t4",
+   "estado": "autonoma",
+   "tiempo_s": 77,
+   "seq": 6,
+   "respuesta": "Avisé del precio desde la ficha de la frutería.",
+   "comentarios": "",
+   "eventos": {
+    "vistas": 5,
+    "volver": 0,
+    "validaciones": 0,
+    "sin_resultados": 0,
+    "acciones": 1,
+    "pantallas": [
+     "lugar/fruteria-a",
+     "reportar/fruteria-a",
+     "reporte-listo"
+    ]
+   }
+  }
+ ],
+ "sus": {
+  "respuestas": [
+   4,
+   2,
+   4,
+   2,
+   4,
+   2,
+   4,
+   2,
+   4,
+   2
+  ],
+  "puntaje": 75.0
+ },
+ "comentarios": {
+  "facil": "La ficha del lugar tiene todo junto: precio, horario y contacto.",
+  "dificil": "Comparar dos lugares es lento porque hay que entrar y salir de las fichas.",
+  "recomendar": "Sí, me habría servido cuando me mudé."
+ },
+ "fuente": "datos sintéticos de validación",
+ "_nota": "Respuesta generada para probar la planilla y el análisis. No proviene de una persona."
+}

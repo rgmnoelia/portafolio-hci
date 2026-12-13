@@ -1,0 +1,25 @@
+{
+  "_nota": "Formato de ejemplo de problemas.json. Copiar a problemas.json y completar a partir de las respuestas reales. La severidad va de 1 (cosmético) a 4 (bloqueante). Los cambios de severidad 3 y 4 se corrigen en la demo y se documentan con capturas de antes y después.",
+  "problemas": [
+    {
+      "id": 1,
+      "tarea": "t4",
+      "problema": "El acceso para avisar de un dato desactualizado no es visible en la ficha.",
+      "evidencia": "1 de 5 participantes no completó la tarea y registró 5 vueltas atrás; otro pidió ayuda. Comentario: «no encontré dónde avisar del precio».",
+      "severidad": 3,
+      "cambio": "Subir el acceso «¿Algún dato está mal?» a los datos clave de la ficha, visible sin desplazar.",
+      "antes": "img/demo/antes-ejemplo.png",
+      "despues": "img/demo/despues-ejemplo.png",
+      "estado": "corregido"
+    },
+    {
+      "id": 2,
+      "tarea": "t2",
+      "problema": "Comparar dos lugares obliga a entrar y salir de las fichas.",
+      "evidencia": "SEQ medio 4,8 y comentarios de 2 participantes: «tuve que entrar a cada lugar para ver los precios».",
+      "severidad": 2,
+      "cambio": "Queda para la próxima iteración: un botón «comparar» desde los resultados.",
+      "estado": "pendiente"
+    }
+  ]
+}

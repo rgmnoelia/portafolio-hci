@@ -1,0 +1,125 @@
+{
+  "formato": "ubika-prueba/v1",
+  "participante": "P5",
+  "inicio": "2026-12-13T18:59:34.635Z",
+  "duracion_s": 382,
+  "perfil": {
+    "edad": "21 a 24",
+    "vinculo": "estudio_o_trabajo",
+    "frecuencia": "casi_siempre",
+    "apps": [
+      "Google Maps",
+      "Instagram"
+    ],
+    "dispositivo": "celular",
+    "excluido": "no"
+  },
+  "tareas": [
+    {
+      "id": "t1",
+      "estado": "autonoma",
+      "tiempo_s": 38,
+      "seq": 6,
+      "respuesta": "Cafe Punto Sur, abre a las 9, gastare 20 mil",
+      "comentarios": "",
+      "eventos": {
+        "vistas": 7,
+        "volver": 0,
+        "validaciones": 0,
+        "sin_resultados": 0,
+        "acciones": 0,
+        "pantallas": [
+          "inicio",
+          "inicio",
+          "inicio",
+          "resultados",
+          "resultados",
+          "lugar/cafeteria-puerto-sur",
+          "lugar/cafeteria-puerto-sur"
+        ]
+      }
+    },
+    {
+      "id": "t2",
+      "estado": "autonoma",
+      "tiempo_s": 20,
+      "seq": 6,
+      "respuesta": "Lomiteria Costanero, buen precio. En total 90 mil se gastaria",
+      "comentarios": "",
+      "eventos": {
+        "vistas": 4,
+        "volver": 0,
+        "validaciones": 0,
+        "sin_resultados": 0,
+        "acciones": 0,
+        "pantallas": [
+          "resultados",
+          "resultados",
+          "lugar/lomiteria-costanero",
+          "lugar/lomiteria-costanero"
+        ]
+      }
+    },
+    {
+      "id": "t3",
+      "estado": "autonoma",
+      "tiempo_s": 39,
+      "seq": 5,
+      "respuesta": "5 estrella, se ve publicada en la seccion de reseña del lugar",
+      "comentarios": "",
+      "eventos": {
+        "vistas": 9,
+        "volver": 0,
+        "validaciones": 1,
+        "sin_resultados": 0,
+        "acciones": 1,
+        "pantallas": [
+          "resultados",
+          "visitas",
+          "buscar",
+          "inicio",
+          "resultados",
+          "lugar/panaderia-central",
+          "lugar/panaderia-central",
+          "resena/panaderia-central",
+          "resena-lista/r-mxm7nuhdsgjb"
+        ]
+      }
+    },
+    {
+      "id": "t4",
+      "estado": "autonoma",
+      "tiempo_s": 52,
+      "seq": 5,
+      "respuesta": "He reportado como error, puse que ha pasado. El dueño del local debería ver eso y actualizarlo",
+      "comentarios": "Estaba al final del todo, pero tiene sentido",
+      "eventos": {
+        "vistas": 8,
+        "volver": 0,
+        "validaciones": 0,
+        "sin_resultados": 0,
+        "acciones": 1,
+        "pantallas": [
+          "resena/panaderia-central",
+          "lugar/panaderia-central",
+          "resultados",
+          "inicio",
+          "lugar/fruteria-a",
+          "reportar/fruteria-a",
+          "reporte-listo/a-mxm7pm2r7muh",
+          "inicio"
+        ]
+      }
+    }
+  ],
+  "sus": {
+    "respuestas": [5, 2, 4, 1, 5, 1, 4, 1, 5, 2],
+    "puntaje": 90
+  },
+  "comentarios": {
+    "facil": "Elegir un lugar para visitar",
+    "dificil": "Realmente nada",
+    "recomendar": "Sí. Es bueno y reune todo en un solo lugar"
+  },
+  "fuente": "respuesta de participante"
+}

@@ -1,0 +1,15 @@
+Hola [nombre] 👋 ¿me das una mano con el trabajo final de la Uni? Es una
+prueba de usabilidad de una app que hicimos con mi equipo: son 4 tareas con
+una demo en tu celular y unas preguntas cortas. Tarda entre 10 y 12 minutos.
+
+No hay respuestas correctas: justo lo que nos sirve es ver dónde algo no se
+entiende, así que si algo te confunde, contalo sin filtro.
+
+Tu código de participante es [P1] (solo sirve para organizar las respuestas,
+no pedimos nombre ni nada personal).
+
+Entrá acá cuando tengas un rato tranquilo:
+[enlace a la planilla]
+
+Al final te aparece un botón para mandarme el resultado por WhatsApp.
+¡Gracias! 🙏

@@ -1,0 +1,128 @@
+{
+  "formato": "ubika-prueba/v1",
+  "participante": "P2",
+  "inicio": "2026-12-13T17:41:08.912Z",
+  "duracion_s": 598,
+  "perfil": {
+    "edad": "25 a 34",
+    "vinculo": "recien_llegado",
+    "frecuencia": "casi_siempre",
+    "apps": [
+      "Google Maps",
+      "TripAdvisor u otras guías",
+      "TikTok"
+    ],
+    "dispositivo": "celular",
+    "excluido": "no"
+  },
+  "tareas": [
+    {
+      "id": "t1",
+      "estado": "autonoma",
+      "tiempo_s": 62,
+      "seq": 6,
+      "respuesta": "Cafe Puerto Sur, horario desde las 9:00, promedio 20 mil",
+      "comentarios": "",
+      "eventos": {
+        "vistas": 8,
+        "volver": 1,
+        "validaciones": 0,
+        "sin_resultados": 0,
+        "acciones": 0,
+        "pantallas": [
+          "inicio",
+          "buscar",
+          "resultados",
+          "inicio",
+          "resultados",
+          "lugar/cafeteria-puerto-sur",
+          "lugar/cafeteria-puerto-sur"
+        ]
+      }
+    },
+    {
+      "id": "t2",
+      "estado": "autonoma",
+      "tiempo_s": 89,
+      "seq": 5,
+      "respuesta": "Lomiteria Costanero tiene mejor precio, calculo unos 90 mil en total",
+      "comentarios": "",
+      "eventos": {
+        "vistas": 10,
+        "volver": 2,
+        "validaciones": 0,
+        "sin_resultados": 1,
+        "acciones": 0,
+        "pantallas": [
+          "inicio",
+          "buscar",
+          "resultados",
+          "buscar",
+          "resultados",
+          "lugar/lomiteria-costanero",
+          "resultados",
+          "lugar/lomiteria-costanero"
+        ]
+      }
+    },
+    {
+      "id": "t3",
+      "estado": "asistida",
+      "tiempo_s": 94,
+      "seq": 4,
+      "respuesta": "Deje 5 estrellas y un comentario corto en Panaderia Central",
+      "comentarios": "",
+      "eventos": {
+        "vistas": 11,
+        "volver": 1,
+        "validaciones": 1,
+        "sin_resultados": 0,
+        "acciones": 1,
+        "pantallas": [
+          "inicio",
+          "visitas",
+          "inicio",
+          "resultados",
+          "lugar/panaderia-central",
+          "lugar/panaderia-central",
+          "resena/panaderia-central",
+          "resena-lista/r-mxm5t3w7e4rt"
+        ]
+      }
+    },
+    {
+      "id": "t4",
+      "estado": "autonoma",
+      "tiempo_s": 68,
+      "seq": 6,
+      "respuesta": "Marque que el precio estaba viejo en Fruteria A",
+      "comentarios": "",
+      "eventos": {
+        "vistas": 7,
+        "volver": 0,
+        "validaciones": 0,
+        "sin_resultados": 0,
+        "acciones": 1,
+        "pantallas": [
+          "inicio",
+          "resultados",
+          "lugar/fruteria-a",
+          "lugar/fruteria-a",
+          "reportar/fruteria-a",
+          "reporte-listo/a-mxm5v8n2k1lp",
+          "inicio"
+        ]
+      }
+    }
+  ],
+  "sus": {
+    "respuestas": [4, 2, 4, 2, 4, 2, 4, 1, 4, 2],
+    "puntaje": 77.5
+  },
+  "comentarios": {
+    "facil": "La info de cada lugar esta bien ordenada",
+    "dificil": "Encontrar al principio donde escribir la resena",
+    "recomendar": "Si, especialmente si sos nuevo en la ciudad"
+  },
+  "fuente": "respuesta de participante"
+}

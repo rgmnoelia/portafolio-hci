@@ -1,0 +1,36 @@
+{
+  "_nota": "Problemas unificados a partir de las respuestas reales de P1 a P5 (5 participantes). La severidad va de 1 (cosmético) a 4 (bloqueante). Los cambios que se corrigieron en la demo tienen capturas de antes y después.",
+  "problemas": [
+    {
+      "id": 1,
+      "tarea": "t4",
+      "problema": "El acceso para avisar de un dato desactualizado está al final de la ficha y no se encuentra.",
+      "evidencia": "1 de 5 participantes no completó la tarea (P4, con 3 vueltas atrás) y P4 dio SEQ 3. Comentarios: «No encontré dónde cambiar el precio» (P4) y «estaba al final del todo» (P5).",
+      "severidad": 3,
+      "cambio": "El aviso ahora está dentro del bloque de datos clave, junto al precio de referencia, visible sin desplazar. Se mantiene también el acceso al final de la ficha, en «Sobre estos datos».",
+      "antes": "img/demo/antes-reporte.webp",
+      "despues": "img/demo/despues-reporte.webp",
+      "estado": "corregido"
+    },
+    {
+      "id": 2,
+      "tarea": "t3",
+      "problema": "No queda claro que la calificación es obligatoria para publicar la reseña, y el acceso para escribirla se busca primero en Mis visitas.",
+      "evidencia": "3 de 5 dispararon la validación del formulario al publicar (P2, P3 y P5). P2 necesitó ayuda y marcó como difícil «encontrar al principio dónde escribir la reseña».",
+      "severidad": 2,
+      "cambio": "Se agregó la indicación de que la calificación es obligatoria junto a las estrellas, y cuando falta un dato el formulario lleva el foco y la vista al campo. El acceso desde la ficha y desde Mis visitas se mantiene.",
+      "antes": "img/demo/antes-resena.webp",
+      "despues": "img/demo/despues-resena.webp",
+      "estado": "corregido"
+    },
+    {
+      "id": 3,
+      "tarea": "t2",
+      "problema": "Comparar precios entre dos lugares obliga a entrar y salir de las fichas.",
+      "evidencia": "1 de 5 participantes necesitó ayuda (P3) y el promedio fue de 1,6 vueltas atrás por participante. Comentarios de P1 y P3 sobre volver atrás para comparar precios.",
+      "severidad": 2,
+      "cambio": "Queda pendiente para la próxima iteración: requiere una vista de comparación lado a lado. Se prefiere no sumar otra pantalla sin probarla antes con usuarios.",
+      "estado": "pendiente"
+    }
+  ]
+}
