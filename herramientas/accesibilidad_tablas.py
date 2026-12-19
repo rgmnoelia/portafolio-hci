@@ -11,7 +11,8 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-INDEX = Path(r"C:\Users\LABTECH\Documents\Heber\HCI\portafolio-hci\index.html")
+RAIZ = Path(__file__).resolve().parents[1]
+INDEX = RAIZ / "index.html"
 texto = INDEX.read_text(encoding="utf-8")
 
 PATRON = re.compile(
